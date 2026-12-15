@@ -1,1057 +1,317 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Antony Deepak Raj | Shopify Developer & WordPress Developer | Full-Stack Software Engineer</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio of Antony Deepak Raj — Full-Stack Software Engineer, Shopify Developer, and E-Commerce Automation Architect specializing in Laravel 11, Shopify GraphQL APIs, AI SEO, and high-velocity web systems." />
-  <meta name="keywords" content="Antony Deepak, Shopify Developer, Full-Stack Engineer, Laravel 11, Shopify API, Liquid Studio, E-Commerce Automation, AI SEO, Portfolio" />
-  <meta name="author" content="Antony Deepak Raj" />
-
-  <!-- Favicon -->
-  <link rel="shortcut icon" href="favicon.ico">
-
-  <!-- Modern Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Modern Stylesheet -->
-  <link rel="stylesheet" href="css/modern.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antony Deepak Raj — Shopify, E-commerce & Growth Engineer</title>
+<meta name="description" content="Antony Deepak Raj builds Shopify stores, custom e-commerce software and growth systems that measurably lift sales.">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/v2.css">
 </head>
+<body class="loading" data-page="home">
 
-<body>
-  <!-- Ambient Dynamic Glows -->
-  <div class="ambient-glow ambient-glow-1"></div>
-  <div class="ambient-glow ambient-glow-2"></div>
-  <div class="ambient-glow ambient-glow-3"></div>
-  <div class="bg-grid-pattern"></div>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="top"><span>Antony Deepak Raj</span><span>Portfolio · 2026</span></div>
+  <div class="count num" id="loaderCount">00</div>
+  <div class="bot"><span>Shopify · E-commerce · Growth</span><span>Dubai, UAE</span></div>
+  <div class="bar" id="loaderBar"></div>
+</div>
+<div class="curtain" id="curtain"></div>
+<div class="cursor" id="cursor"></div><div class="cursor-ring" id="ring"></div>
+<div class="noise"></div>
+<div class="progress" id="progress"></div>
 
-  <!-- ==========================================================================
-       NAVIGATION BAR
-       ========================================================================== -->
-  <header class="site-navbar">
-    <div class="navbar-inner">
-      <a href="#home" class="site-brand">
-        <div class="brand-monogram">AD</div>
-        <div class="brand-text">
-          <span class="brand-name">Antony Deepak</span>
-          <span class="brand-status"><span class="status-dot"></span> Shopify &amp; WordPress Developer</span>
-        </div>
-      </a>
+<nav class="nav" id="nav">
+  <a href="#home" class="logo magnetic">AD<i></i></a>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:14px">
+    <span class="status"><i></i>Available for projects</span>
+    <a href="#contact" class="btn btn-lime magnetic"><span class="fill"></span>Let's talk <span class="arr">→</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#work">Work</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a>
+</div>
 
-      <!-- Desktop Links -->
-      <ul class="nav-links-desktop">
-        <li class="nav-link-item"><a href="#home" class="active">Home</a></li>
-        <li class="nav-link-item"><a href="#about">About</a></li>
-        <li class="nav-link-item"><a href="#services">Services</a></li>
-        <li class="nav-link-item"><a href="#flagship" class="highlight">Shopify Platform</a></li>
-        <li class="nav-link-item"><a href="#projects">Projects</a></li>
-        <li class="nav-link-item"><a href="#skills">Skills</a></li>
-        <li class="nav-link-item"><a href="#experience">Experience</a></li>
-        <li class="nav-link-item"><a href="#contact">Contact</a></li>
-      </ul>
-
-      <!-- Action Buttons -->
-      <div class="nav-actions">
-        <a href="Webdevelopment_cv.pdf" download class="btn-nav-action btn-nav-outline">
-          <i data-lucide="download"></i> CV
-        </a>
-        <a href="#contact" class="btn-nav-action btn-nav-primary">
-          Let's Talk
-        </a>
-        <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
-          <i data-lucide="menu"></i>
-        </button>
+<header class="hero" id="home">
+  <canvas id="field"></canvas>
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap">
+    <div>
+      <span class="kicker hero-in"><b>●</b> Shopify Developer · E-commerce & Growth Engineer</span>
+      <h1 id="heroTitle">
+        <span class="line"><span>I build stores</span></span>
+        <span class="line"><span>that <span class="serif grad">actually</span></span></span>
+        <span class="line"><span>sell.</span></span>
+      </h1>
+      <div class="roles hero-in">I'm Antony — <span class="rot" id="rot"><span>Shopify Developer</span><span>E-commerce Lead</span><span>Full-Stack Engineer</span><span>Growth Marketer</span><span>AI Automation Builder</span></span></div>
+      <p class="lead hero-in">I design and engineer <b>Shopify &amp; OpenCart stores</b>, <b>custom e-commerce software</b> and the <b>ads, SEO and reporting</b> around them. Most recently: <b>+26% sales</b> and <b>+54% new customers</b> in five weeks at an online grocery store in Dubai.</p>
+      <div class="ctas hero-in">
+        <a href="#work" class="btn btn-lime magnetic"><span class="fill"></span>See my work <span class="arr">→</span></a>
+        <a href="Webdevelopment_cv.pdf" class="btn btn-ghost magnetic" target="_blank" rel="noopener"><span class="fill"></span>Download CV</a>
       </div>
     </div>
-  </header>
+    <div class="portrait" id="portrait">
+      <div class="frame"><img src="images/antony.jpg" alt="Antony Deepak Raj" id="portraitImg" style="object-position:50% 18%"></div>
+      <div class="name">Based in Dubai · Open to remote<b>Antony Deepak Raj</b></div>
+      <div class="chip c1" data-depth="1.4"><span class="dot">↗</span><div><b class="lime">+26%</b><span>store sales in<br>5 weeks</span></div></div>
+      <div class="chip c2" data-depth="-1"><span class="dot">◎</span><div><b>−49%</b><span>cost per<br>ad sale</span></div></div>
+      <div class="chip c3" data-depth="0.8"><span class="dot">⚡</span><div><b>+40%</b><span>organic traffic<br>(MPM Hobbies)</span></div></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><i></i>Scroll</div>
+</header>
 
-  <!-- Mobile Drawer Menu -->
-  <div class="mobile-drawer">
-    <ul class="mobile-drawer-links">
-      <li><a href="#home">Home <i data-lucide="arrow-up-right"></i></a></li>
-      <li><a href="#about">About <i data-lucide="arrow-up-right"></i></a></li>
-      <li><a href="#services">Services <i data-lucide="arrow-up-right"></i></a></li>
-      <li><a href="#flagship" style="color: #70bbf9;">Shopify Platform <i data-lucide="sparkles"></i></a></li>
-      <li><a href="#projects">Projects <i data-lucide="arrow-up-right"></i></a></li>
-      <li><a href="#skills">Skills <i data-lucide="arrow-up-right"></i></a></li>
-      <li><a href="#experience">Experience <i data-lucide="arrow-up-right"></i></a></li>
-      <li><a href="#contact">Contact <i data-lucide="arrow-up-right"></i></a></li>
-    </ul>
+<div class="marquee" aria-hidden="true">
+  <div class="row" data-dir="-1"><span>Shopify</span><span>E-commerce Growth</span><span>OpenCart</span><span>Laravel</span><span>Meta Ads</span><span>Google Ads</span><span>SEO &amp; AI Search</span><span>GSAP</span></div>
+  <div class="row outline" data-dir="1"><span>Liquid</span><span>Automation</span><span>Data Dashboards</span><span>WordPress</span><span>Conversion</span><span>Tracking</span><span>Cloudflare</span><span>AI Pipelines</span></div>
+</div>
 
-    <div style="display: flex; gap: 15px; margin-top: 20px;">
-      <a href="Webdevelopment_cv.pdf" download class="btn-nav-action btn-nav-outline" style="flex: 1; justify-content: center;">
-        <i data-lucide="download"></i> Download CV
+<section class="sec" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="n"><span class="count" data-to="26" data-prefix="+">0</span><sup>%</sup></div><p>Sales lift at FMCG Basket, 9 Nov–15 Dec vs the same dates a month earlier</p></div>
+      <div class="stat"><div class="n"><span class="count" data-to="54" data-prefix="+">0</span><sup>%</sup></div><p>More new customers in the same period</p></div>
+      <div class="stat"><div class="n"><span class="count" data-to="49" data-prefix="−">0</span><sup>%</sup></div><p>Lower cost per sale from Meta ads, October to November</p></div>
+      <div class="stat"><div class="n"><span class="count" data-to="6">0</span><sup>+</sup></div><p>Custom e-commerce systems built, from SaaS to internal tools</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="featured">
+  <div class="wrap">
+    <div class="sec-label"><i></i><b>01</b> Featured case study</div>
+    <div class="feature" id="feature">
+      <div class="feature-grid">
+        <div>
+          <span class="badge">● Live project · Kosmonte Foods, Dubai</span>
+          <h3>FMCG Basket: growing an online grocery store</h3>
+          <p>I joined in November and took over the store, the ads, the tracking and the reporting. I moved the ad budget to what was working, fixed tracking that was double-counting sales, launched Google Ads and built a live sales report that updates itself from an Excel upload.</p>
+          <div class="kpis">
+            <div class="kpi"><b class="lime">+26%</b><span>Sales, 9 Nov–15 Dec vs a month earlier</span></div>
+            <div class="kpi"><b>+24%</b><span>Orders in the same period</span></div>
+            <div class="kpi"><b>+54%</b><span>New customers</span></div>
+            <div class="kpi"><b>1.96× → 3.48×</b><span>Meta return on ad spend, Oct → Nov</span></div>
+          </div>
+          <a href="fmcgbasket.html" class="btn btn-lime magnetic"><span class="fill"></span>Read the case study <span class="arr">→</span></a>
+        </div>
+        <div class="dash" id="dash">
+          <div class="dash-top"><div class="dots"><i></i><i></i><i></i></div><span class="t">fmcgbasket / sales-report</span></div>
+          <div class="row3">
+            <div class="mini"><span>Sales</span><b>+26%</b></div>
+            <div class="mini"><span>Orders</span><b>+24%</b></div>
+            <div class="mini"><span>New customers</span><b>+54%</b></div>
+          </div>
+          <svg viewBox="0 0 440 210" id="dashSvg" role="img" aria-label="Weekly sales per day, indexed to the October average, rising after November">
+            <defs><linearGradient id="dg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7FD12F"/><stop offset="1" stop-color="#D4FF3A"/></linearGradient>
+              <linearGradient id="dl" x1="0" x2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#3EE6FF"/></linearGradient></defs>
+            <line x1="0" x2="440" y1="118" y2="118" stroke="rgba(255,255,255,.25)" stroke-dasharray="4 4"/>
+            <text x="436" y="112" text-anchor="end" fill="#9097A3" font-size="10" font-family="JetBrains Mono">Oct avg = 100</text>
+            <g id="dashBars"></g>
+            <path id="dashLine" fill="none" stroke="url(#dl)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="cap"><span>Sales per day, by week</span><span>28 Sep → 13 Dec</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec work" id="work" style="padding-top:40px">
+  <div class="wrap work-head">
+    <div>
+      <div class="sec-label"><i></i><b>02</b> Selected work</div>
+      <h2 class="h2 reveal-lines"><span class="rl"><span>Stores, software</span></span><span class="rl"><span>&amp; <span class="serif">systems</span> that ship.</span></span></h2>
+    </div>
+    <span class="hint">Scroll to explore →</span>
+  </div>
+  <div class="hscroll" id="hscroll">
+    <div class="htrack" id="htrack">
+      <a class="proj dashcard" href="fmcgbasket.html" data-cursor="Read">
+        <div class="img"><span class="tag">E-commerce · Growth</span><span class="result">+26% sales</span>
+          <div class="mock mockui" style="width:80%">
+            <div style="font:600 13px var(--display);margin-bottom:8px">Since 9 Nov vs a month earlier</div>
+            <div class="mrow"><span>Sales</span><span class="mb"><i data-w="100"></i></span><span class="mc">+26%</span></div>
+            <div class="mrow"><span>Orders</span><span class="mb"><i data-w="95"></i></span><span class="mc">+24%</span></div>
+            <div class="mrow"><span>Customers</span><span class="mb"><i data-w="97"></i></span><span class="mc">+27%</span></div>
+            <div class="mrow"><span>New customers</span><span class="mb"><i data-w="100"></i></span><span class="mc">+54%</span></div>
+          </div>
+        </div>
+        <div class="body"><span class="num">01 / 06</span><h3>FMCG Basket</h3><p>Ads, tracking, SEO and a self-updating sales report for an online grocery store in Dubai.</p>
+          <div class="meta"><span class="stack">OpenCart · Meta · Google Ads · GSAP</span><span class="go">Case study ↗</span></div></div>
       </a>
-      <a href="#contact" class="btn-nav-action btn-nav-primary" style="flex: 1; justify-content: center;">
-        Hire Me
+      <a class="proj" href="shopify-software.html" data-cursor="Read">
+        <div class="img"><span class="tag">Custom SaaS · Flagship</span><img src="images/shopify-project.jpg" alt="Shopify Agent Platform" loading="lazy"></div>
+        <div class="body"><span class="num">02 / 06</span><h3>Shopify Agent Platform</h3><p>Laravel 11 SaaS with AI SEO generation, an in-browser Liquid editor and multi-modular backups.</p>
+          <div class="meta"><span class="stack">Laravel · Shopify API · Ollama</span><span class="go">Case study ↗</span></div></div>
+      </a>
+      <a class="proj" href="http://mpmhobbies.com" target="_blank" rel="noopener" data-cursor="Visit">
+        <div class="img"><span class="tag">Shopify · E-commerce</span><span class="result">+40% organic</span><img src="images/img-3.jpg" alt="MPM Hobbies" loading="lazy"></div>
+        <div class="body"><span class="num">03 / 06</span><h3>MPM Hobbies</h3><p>Full Shopify build and marketing: 40% more organic traffic and 30% lower ad cost per click.</p>
+          <div class="meta"><span class="stack">Shopify · Liquid · Google Ads</span><span class="go">Visit store ↗</span></div></div>
+      </a>
+      <a class="proj" href="https://maestheticsandbeauty.co.uk/" target="_blank" rel="noopener" data-cursor="Visit">
+        <div class="img"><span class="tag">Shopify · SEO</span><span class="result">+35% organic</span><img src="images/img-2.jpg" alt="Maesthetic &amp; Beauty" loading="lazy"></div>
+        <div class="body"><span class="num">04 / 06</span><h3>Maesthetic &amp; Beauty</h3><p>Beauty store with a smooth mobile experience: 35% more organic traffic and 40% better ad click-through.</p>
+          <div class="meta"><span class="stack">Shopify · WordPress · Meta Ads</span><span class="go">Visit store ↗</span></div></div>
+      </a>
+      <a class="proj" href="https://brighthorizonservices.com/home-1/" target="_blank" rel="noopener" data-cursor="Visit">
+        <div class="img"><span class="tag">Web · SEO</span><img src="images/img-1.jpg" alt="Bright Horizon Services" loading="lazy"></div>
+        <div class="body"><span class="num">05 / 06</span><h3>Bright Horizon Services</h3><p>Corporate platform for a UK services firm with custom theming, technical SEO and 99.9% uptime.</p>
+          <div class="meta"><span class="stack">WordPress · PHP</span><span class="go">Visit site ↗</span></div></div>
+      </a>
+      <a class="proj" href="http://harrowsecurityvehicles.com" target="_blank" rel="noopener" data-cursor="Visit">
+        <div class="img"><span class="tag">Web platform</span><img src="images/img-4.jpg" alt="Harrow Security Vehicles" loading="lazy"></div>
+        <div class="body"><span class="num">06 / 06</span><h3>Harrow Security Vehicles</h3><p>Lead-generation site for an armoured vehicle company in the UAE, with detailed spec pages.</p>
+          <div class="meta"><span class="stack">Web · Responsive UI</span><span class="go">Visit site ↗</span></div></div>
       </a>
     </div>
   </div>
-
-  <main class="main-wrapper">
-    <!-- ==========================================================================
-         HERO SECTION
-         ========================================================================== -->
-    <section id="home" class="hero-section">
-      <div class="hero-grid">
-        <div class="hero-text-content">
-          <span class="badge-tag">
-            <i data-lucide="sparkles" style="width: 15px; height: 15px;"></i> Shopify Developer • WordPress Developer • Full-Stack Engineer
-          </span>
-
-          <h1 class="hero-title">
-            Shopify Developer &amp;<br>
-            <span class="text-gradient">WordPress Developer</span><br>
-            Building High-Velocity Systems
-          </h1>
-
-          <p class="hero-description">
-            Hi, I'm <strong>Antony Deepak Raj</strong>—a dedicated <strong>Shopify Developer</strong>, <strong>WordPress Developer</strong>, and <strong>Full-Stack Software Engineer</strong>. I engineer high-converting e-commerce stores, custom WordPress platforms, proprietary SaaS tools, and automated AI pipelines.
-          </p>
-
-          <div class="hero-cta-group">
-            <a href="#flagship" class="btn-primary-glow btn">
-              Explore Shopify Platform <i data-lucide="arrow-right" style="width: 18px; height: 18px;"></i>
-            </a>
-            <a href="Webdevelopment_cv.pdf" download class="btn-secondary-glass btn">
-              Download CV <i data-lucide="download" style="width: 18px; height: 18px;"></i>
-            </a>
-            <a href="#projects" class="btn-secondary-glass btn">
-              View Work <i data-lucide="layers" style="width: 18px; height: 18px;"></i>
-            </a>
-          </div>
-
-          <!-- Key Metrics / Numbers -->
-          <div class="hero-metrics-bar">
-            <div class="metric-item">
-              <div class="metric-val"><span class="counter-anim" data-count="6" data-suffix="+">6+</span></div>
-              <div class="metric-lbl">Enterprise Systems Built</div>
-            </div>
-            <div class="metric-item">
-              <div class="metric-val"><span class="counter-anim" data-count="40" data-suffix="%">40%</span></div>
-              <div class="metric-lbl">Organic Traffic Growth</div>
-            </div>
-            <div class="metric-item">
-              <div class="metric-val"><span class="counter-anim" data-count="85" data-suffix="%">85%</span></div>
-              <div class="metric-lbl">SEO & Catalog Automation</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Side Visual -->
-        <div class="hero-visual-card">
-          <div class="hero-avatar-frame">
-            <img src="images/about.jpg" alt="Antony Deepak Raj">
-            <div class="hero-avatar-overlay"></div>
-            <div class="hero-avatar-details">
-              <div class="hero-avatar-name">Antony Deepak Raj D</div>
-              <div class="hero-avatar-role">B.E. Mechanical & Software Engineer</div>
-            </div>
-          </div>
-
-          <!-- Floating Tech Badges -->
-          <div class="floating-chip chip-1">
-            <i data-lucide="shopping-bag"></i> Shopify Expert &amp; Liquid
-          </div>
-          <div class="floating-chip chip-2">
-            <i data-lucide="globe"></i> WordPress &amp; WooCommerce
-          </div>
-          <div class="floating-chip chip-3">
-            <i data-lucide="code-2"></i> Laravel &amp; AI Systems
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         ABOUT ME & PHILOSOPHY SECTION
-         ========================================================================== -->
-    <section id="about" class="section-wrapper">
-      <div class="section-head">
-        <span class="section-eyebrow"><i data-lucide="user"></i> Background & Philosophy</span>
-        <h2 class="section-title">Who Am I?</h2>
-        <p class="section-subtitle">
-          Bridging rigorous mechanical engineering fundamentals with modern full-stack web software and growth architecture.
-        </p>
-      </div>
-
-      <div style="display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: stretch;">
-        <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 40px; backdrop-filter: var(--glass-blur); display: flex; flex-direction: column; justify-content: center;">
-          <h3 style="font-family: var(--font-heading); font-size: 24px; color: #fff; margin-bottom: 20px;">
-            Full-Stack Software Engineer & E-Commerce Strategist
-          </h3>
-          <p style="color: var(--text-sub); font-size: 16px; line-height: 1.8; margin-bottom: 18px;">
-            I am a Software Engineer and Shopify Developer with deep expertise in designing custom web platforms, automating high-scale store operations, and executing technical SEO that drives measurable business expansion.
-          </p>
-          <p style="color: var(--text-sub); font-size: 16px; line-height: 1.8; margin-bottom: 18px;">
-            I architected and developed the <strong>Shopify Agent Platform</strong>—a proprietary enterprise-grade software suite built with Laravel 11, Shopify GraphQL/REST APIs, Ollama local LLMs, and multi-modular backup algorithms that eliminates manual bottlenecks for high-volume stores.
-          </p>
-          <p style="color: var(--text-sub); font-size: 16px; line-height: 1.8; margin-bottom: 0;">
-            Holding a Bachelor of Engineering in Mechanical Engineering from Francis Xavier Engineering College, I leverage systemic analytical methodologies to deconstruct complex technical challenges into robust, resilient code architectures.
-          </p>
-        </div>
-
-        <!-- Quick Spec Highlights Card -->
-        <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 40px; backdrop-filter: var(--glass-blur); display: flex; flex-direction: column; justify-content: space-between;">
-          <h4 style="font-family: var(--font-heading); font-size: 18px; color: #fff; margin-bottom: 24px; text-transform: uppercase; letter-spacing: 1.5px;">
-            Core Pillars
-          </h4>
-
-          <div style="display: flex; flex-direction: column; gap: 20px;">
-            <div style="display: flex; gap: 16px;">
-              <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(44, 152, 240, 0.15); display: flex; align-items: center; justify-content: center; color: var(--primary); font-size: 20px; flex-shrink: 0;">
-                <i data-lucide="cpu"></i>
-              </div>
-              <div>
-                <strong style="color: #fff; font-size: 16px; display: block;">System Architecture</strong>
-                <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 0;">Laravel 11, PHP 8.1+, REST & GraphQL APIs, Stream Dispatchers, MySQL database design.</p>
-              </div>
-            </div>
-
-            <div style="display: flex; gap: 16px;">
-              <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(16, 185, 129, 0.15); display: flex; align-items: center; justify-content: center; color: var(--accent-emerald); font-size: 20px; flex-shrink: 0;">
-                <i data-lucide="bot"></i>
-              </div>
-              <div>
-                <strong style="color: #fff; font-size: 16px; display: block;">AI Automation Pipelines</strong>
-                <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 0;">Local Ollama LLMs & Gemini AI for automated metadata, alt-text generation, and deep catalog intelligence.</p>
-              </div>
-            </div>
-
-            <div style="display: flex; gap: 16px;">
-              <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(99, 102, 241, 0.15); display: flex; align-items: center; justify-content: center; color: var(--accent-indigo); font-size: 20px; flex-shrink: 0;">
-                <i data-lucide="trending-up"></i>
-              </div>
-              <div>
-                <strong style="color: #fff; font-size: 16px; display: block;">Conversion & Technical SEO</strong>
-                <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 0;">Screaming Frog, Google Search Console, Google Indexing API, Google Ads, GTM, speed tuning.</p>
-              </div>
-            </div>
-          </div>
-
-          <div style="padding-top: 25px; border-top: 1px solid var(--border-subtle); margin-top: 20px; display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-size: 13px; color: var(--text-muted);">Tuticorin, Tamil Nadu, India • Global Remote</span>
-            <a href="https://www.linkedin.com/in/antony-deepak-raj" target="_blank" style="color: var(--primary); font-size: 13px; font-weight: 700; text-decoration: none;">
-              LinkedIn Profile ↗
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         FLAGSHIP PROJECT SHOWCASE: SHOPIFY AGENT PLATFORM
-         ========================================================================== -->
-    <section id="flagship" class="section-wrapper" style="padding-top: 20px;">
-      <div class="section-head">
-        <span class="section-eyebrow"><i data-lucide="crown"></i> Flagship Software</span>
-        <h2 class="section-title">Shopify Agent Platform</h2>
-        <p class="section-subtitle">
-          A proprietary, enterprise-grade E-Commerce Automation, AI SEO generation, and Liquid Theme Architecture suite.
-        </p>
-      </div>
-
-      <div class="flagship-card">
-        <div class="flagship-glow-top"></div>
-        <div class="flagship-grid">
-          <div>
-            <span class="flagship-badge">
-              <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i> Proprietary Custom Software • Laravel 11
-            </span>
-            <h3 class="flagship-title">Shopify Agent Platform</h3>
-            <p class="flagship-description">
-              Engineered to eliminate high-volume store operational bottlenecks. Features bulk AI-driven SEO description and alt-text generation, an in-browser Liquid theme code editor, multi-modular ZIP backup engine preserving full directory trees, and automated Google Indexing diagnostics.
-            </p>
-
-            <div class="flagship-feature-pills">
-              <div class="feature-pill-item">
-                <i data-lucide="sparkles"></i>
-                <div>
-                  <strong>AI SEO Overdrive</strong>
-                  <p>Bulk generation of high-converting metadata & alt-text via Ollama and Gemini AI.</p>
-                </div>
-              </div>
-
-              <div class="feature-pill-item">
-                <i data-lucide="code-2"></i>
-                <div>
-                  <strong>In-Browser Liquid Studio</strong>
-                  <p>Real-time theme code editor with syntax tree navigation & direct Shopify deployment.</p>
-                </div>
-              </div>
-
-              <div class="feature-pill-item">
-                <i data-lucide="archive"></i>
-                <div>
-                  <strong>Multi-Modular ZIP Backups</strong>
-                  <p>Zero-timeout backups preserving nested theme folders, products, media & orders.</p>
-                </div>
-              </div>
-
-              <div class="feature-pill-item">
-                <i data-lucide="search-check"></i>
-                <div>
-                  <strong>Deep 0-Ref Scanner</strong>
-                  <p>Cross-references themes and metafields to safely eliminate orphan store media.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="flagship-actions">
-              <a href="shopify-software.html" class="btn-primary-glow btn">
-                Read Full Technical Case Study <i data-lucide="arrow-right" style="width: 18px; height: 18px;"></i>
-              </a>
-              <a href="#contact" class="btn-secondary-glass btn">
-                Request Demo / Consult
-              </a>
-            </div>
-          </div>
-
-          <div class="flagship-preview-img-box">
-            <img src="images/shopify-project.jpg" alt="Shopify Agent Platform Banner">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         SERVICES SECTION
-         ========================================================================== -->
-    <section id="services" class="section-wrapper">
-      <div class="section-head">
-        <span class="section-eyebrow"><i data-lucide="briefcase"></i> Core Capabilities</span>
-        <h2 class="section-title">What I Build &amp; Deliver</h2>
-        <p class="section-subtitle">
-          From custom Shopify e-commerce ecosystems and WordPress platforms to proprietary full-stack SaaS and automated AI pipelines.
-        </p>
-      </div>
-
-      <div class="services-grid">
-        <!-- Service 1: Shopify Developer -->
-        <div class="service-card">
-          <div class="service-icon-box shopify">
-            <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-          </div>
-          <h3>Shopify Developer &amp; Store Architecture</h3>
-          <p>Specialized in building high-conversion Shopify stores from the ground up. Custom Liquid template architecture, Shopify GraphQL &amp; REST Admin APIs, checkout extensibility, custom app bridges, theme performance tuning (90+ mobile speed), and multi-store catalog synchronization.</p>
-          <div class="service-tech-tags">
-            <span class="service-tag">Shopify Plus</span>
-            <span class="service-tag">Custom Liquid</span>
-            <span class="service-tag">GraphQL API</span>
-            <span class="service-tag">Checkout Extensibility</span>
-            <span class="service-tag">Store Speed (90+)</span>
-            <span class="service-tag">Store Migration</span>
-          </div>
-        </div>
-
-        <!-- Service 2: WordPress Developer -->
-        <div class="service-card">
-          <div class="service-icon-box wordpress">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 14.83 4.24 4.24"/></svg>
-          </div>
-          <h3>WordPress Developer &amp; Custom CMS Solutions</h3>
-          <p>Architecting bespoke WordPress themes and plugins tailored to business workflows. Expertise in WooCommerce scaling, custom post types, REST API endpoints, headless WP integrations, core security hardening, multi-site network synchronization, and database query optimization.</p>
-          <div class="service-tech-tags">
-            <span class="service-tag">WordPress Core</span>
-            <span class="service-tag">WooCommerce</span>
-            <span class="service-tag">Custom Plugins</span>
-            <span class="service-tag">Bespoke Themes</span>
-            <span class="service-tag">Core Hardening</span>
-            <span class="service-tag">Multi-Site Sync</span>
-          </div>
-        </div>
-
-        <!-- Service 3: Custom Software & SaaS -->
-        <div class="service-card">
-          <div class="service-icon-box laravel">
-            <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-          </div>
-          <h3>Custom Full-Stack Software &amp; SaaS</h3>
-          <p>Engineering proprietary web platforms and automation tools (including the flagship Shopify Agent Platform). Built with Laravel 11, PHP 8.1+, asynchronous queue workers, stream dispatchers, multi-tenant databases, and enterprise data models.</p>
-          <div class="service-tech-tags">
-            <span class="service-tag">Laravel 11</span>
-            <span class="service-tag">PHP 8.1+</span>
-            <span class="service-tag">Proprietary SaaS</span>
-            <span class="service-tag">Queue Workers</span>
-            <span class="service-tag">MySQL</span>
-          </div>
-        </div>
-
-        <!-- Service 4: AI SEO & Pipelines -->
-        <div class="service-card">
-          <div class="service-icon-box ai">
-            <svg viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
-          </div>
-          <h3>AI SEO &amp; Automated Catalog Pipelines</h3>
-          <p>Automated LLM metadata generation for high-volume catalogs. Integrates local Ollama models and cloud Gemini AI to inject high-converting product descriptions, SEO meta tags, and smart image alt-texts across 10,000+ store items in batch.</p>
-          <div class="service-tech-tags">
-            <span class="service-tag">Ollama LLMs</span>
-            <span class="service-tag">Gemini Pro API</span>
-            <span class="service-tag">Bulk Alt-Text</span>
-            <span class="service-tag">Catalog Automation</span>
-          </div>
-        </div>
-
-        <!-- Service 5: Store Backups -->
-        <div class="service-card">
-          <div class="service-icon-box backup">
-            <svg viewBox="0 0 24 24"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg>
-          </div>
-          <h3>Store Resilience &amp; Multi-Modular Backups</h3>
-          <p>Zero-timeout backup engines that archive entire Shopify and WordPress stores into structured directories. Preserves nested Liquid theme folders, media files, CSV/Excel products, variants, orders, and customer records with 1-click restore.</p>
-          <div class="service-tech-tags">
-            <span class="service-tag">ZipArchive</span>
-            <span class="service-tag">Chunked Streaming</span>
-            <span class="service-tag">Theme Hierarchies</span>
-            <span class="service-tag">Disaster Recovery</span>
-          </div>
-        </div>
-
-        <!-- Service 6: Technical SEO -->
-        <div class="service-card">
-          <div class="service-icon-box" style="background: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.4); color: #f59e0b;">
-            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          </div>
-          <h3>Technical SEO &amp; Google Indexing Engine</h3>
-          <p>Direct integration with Google Search Console and Google Indexing API v3. Batch crawl inspection, noindex detection, automated URL indexing submission, and deep-scan 0-reference asset identification across themes and metafields.</p>
-          <div class="service-tech-tags">
-            <span class="service-tag">Google Indexing API</span>
-            <span class="service-tag">Search Console</span>
-            <span class="service-tag">0-Ref Scanner</span>
-            <span class="service-tag">Screaming Frog</span>
-          </div>
-        </div>
-
-        <!-- Service 7: Paid Ads & CRO -->
-        <div class="service-card">
-          <div class="service-icon-box growth">
-            <svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
-          </div>
-          <h3>Conversion Rate Optimization &amp; Paid Media</h3>
-          <p>High-ROI Google Ads and Meta Ads campaign management, reducing cost-per-click by 30% while increasing qualified lead volume. Google Tag Manager (GTM) event tracking, enhanced e-commerce funnels, and landing page CRO.</p>
-          <div class="service-tech-tags">
-            <span class="service-tag">Google Ads</span>
-            <span class="service-tag">Meta Ads</span>
-            <span class="service-tag">GTM Tracking</span>
-            <span class="service-tag">CRO Funnels</span>
-          </div>
-        </div>
-
-        <!-- Service 8: Full-Stack Web -->
-        <div class="service-card">
-          <div class="service-icon-box" style="background: rgba(168, 85, 247, 0.14); border-color: rgba(168, 85, 247, 0.4); color: #a855f7;">
-            <svg viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
-          </div>
-          <h3>Full-Stack Web Development &amp; Modern UX</h3>
-          <p>Mobile-first responsive web development built on modern semantic HTML5, CSS Flexbox/Grid, and interactive GSAP animations. Clean, modular, accessible code that delivers lightning-fast load times and smooth micro-interactions.</p>
-          <div class="service-tech-tags">
-            <span class="service-tag">HTML5 / CSS3</span>
-            <span class="service-tag">JavaScript ES6+</span>
-            <span class="service-tag">GSAP Animations</span>
-            <span class="service-tag">Responsive UI</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         PROJECTS SECTION
-         ========================================================================== -->
-    <section id="projects" class="section-wrapper">
-      <div class="section-head">
-        <span class="section-eyebrow"><i data-lucide="folder-git-2"></i> Portfolio</span>
-        <h2 class="section-title">Selected Projects</h2>
-        <p class="section-subtitle">
-          A showcase of custom software platforms, client e-commerce stores, and high-performance websites.
-        </p>
-      </div>
-
-      <!-- Filter Tabs -->
-      <div class="projects-filter-bar">
-        <button class="filter-btn active" data-filter="all">All Projects</button>
-        <button class="filter-btn" data-filter="software">Custom Software & SaaS</button>
-        <button class="filter-btn" data-filter="shopify">Shopify & E-Commerce</button>
-        <button class="filter-btn" data-filter="web">Web Development</button>
-      </div>
-
-      <div class="projects-grid">
-        <!-- Project 1: Shopify Agent (Software) -->
-        <div class="project-item-card" data-category="software">
-          <div class="project-img-wrapper">
-            <span class="project-category-badge">Custom SaaS • Flagship</span>
-            <img src="images/shopify-project.jpg" alt="Shopify Agent Platform">
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">Shopify Agent Platform</h3>
-            <p class="project-desc">
-              Custom full-stack Laravel 11 SaaS featuring in-browser Liquid theme code editing, AI SEO metadata automation, and multi-modular ZIP backups.
-            </p>
-            <div class="project-footer">
-              <a href="shopify-software.html" class="project-link-btn">
-                Read Case Study <i data-lucide="arrow-right"></i>
-              </a>
-              <span style="font-size: 12px; color: var(--accent-indigo); font-weight: 700;">Laravel • Shopify API</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2: Bright Horizon (Web) -->
-        <div class="project-item-card" data-category="web">
-          <div class="project-img-wrapper">
-            <span class="project-category-badge">Web Development • SEO</span>
-            <img src="images/img-1.jpg" alt="Bright Horizon Services">
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">Bright Horizon Services UK</h3>
-            <p class="project-desc">
-              High-performance corporate web platform engineered for a UK services firm with custom theme styling, SEO optimization, and 99.9% uptime.
-            </p>
-            <div class="project-footer">
-              <a href="https://brighthorizonservices.com/home-1/" target="_blank" class="project-link-btn">
-                Visit Website <i data-lucide="external-link"></i>
-              </a>
-              <span style="font-size: 12px; color: var(--primary); font-weight: 700;">WordPress • PHP</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3: MPM Hobbies (Shopify) -->
-        <div class="project-item-card" data-category="shopify">
-          <div class="project-img-wrapper">
-            <span class="project-category-badge">Shopify • E-Commerce</span>
-            <img src="images/img-3.jpg" alt="MPM Hobbies">
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">MPM Hobbies</h3>
-            <p class="project-desc">
-              Full Shopify store development and digital marketing strategy that achieved a 40% organic traffic increase and 30% reduction in ad CPC.
-            </p>
-            <div class="project-footer">
-              <a href="http://mpmhobbies.com" target="_blank" class="project-link-btn">
-                Visit Store <i data-lucide="external-link"></i>
-              </a>
-              <span style="font-size: 12px; color: var(--accent-shopify); font-weight: 700;">Shopify • Liquid • Ads</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 4: Maesthetic & Beauty (Shopify) -->
-        <div class="project-item-card" data-category="shopify">
-          <div class="project-img-wrapper">
-            <span class="project-category-badge">Shopify • E-Commerce</span>
-            <img src="images/img-2.jpg" alt="Maesthetic & Beauty">
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">Maesthetic & Beauty</h3>
-            <p class="project-desc">
-              Bespoke beauty e-commerce store with seamless mobile UX, leading to 35% organic traffic expansion and 40% CTR improvement on paid campaigns.
-            </p>
-            <div class="project-footer">
-              <a href="https://maestheticsandbeauty.co.uk/" target="_blank" class="project-link-btn">
-                Visit Store <i data-lucide="external-link"></i>
-              </a>
-              <span style="font-size: 12px; color: var(--accent-shopify); font-weight: 700;">Shopify • SEO</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 5: Harrow Security Vehicles (Web) -->
-        <div class="project-item-card" data-category="web">
-          <div class="project-img-wrapper">
-            <span class="project-category-badge">Web Development</span>
-            <img src="images/img-4.jpg" alt="Harrow Security Vehicles">
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">Harrow Security Vehicles</h3>
-            <p class="project-desc">
-              High-performance website for an armored security vehicle company in UAE, featuring armored specs, responsive mobile engagement, and lead generation.
-            </p>
-            <div class="project-footer">
-              <a href="http://harrowsecurityvehicles.com" target="_blank" class="project-link-btn">
-                Visit Website <i data-lucide="external-link"></i>
-              </a>
-              <span style="font-size: 12px; color: var(--primary); font-weight: 700;">Web Platform</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         SKILLS SECTION
-         ========================================================================== -->
-    <section id="skills" class="section-wrapper">
-      <div class="section-head">
-        <span class="section-eyebrow"><i data-lucide="terminal"></i> Technical Stack</span>
-        <h2 class="section-title">Skills & Technologies</h2>
-        <p class="section-subtitle">
-          Proficiencies honed across enterprise software development, Shopify APIs, and performance marketing.
-        </p>
-      </div>
-
-      <div class="skills-grid">
-        <!-- Category 1: Backend & Systems -->
-        <div class="skill-category-box">
-          <h3 class="skill-cat-title"><i data-lucide="server"></i> Backend & Architecture</h3>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>Laravel 11 & PHP 8.1+</span>
-              <span>90%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress" data-target="90%"></div>
-            </div>
-          </div>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>Shopify Admin GraphQL & REST APIs</span>
-              <span>95%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress green" data-target="95%"></div>
-            </div>
-          </div>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>MySQL Database & Storage Disks</span>
-              <span>85%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress" data-target="85%"></div>
-            </div>
-          </div>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>Queue Workers & Stream Dispatchers</span>
-              <span>88%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress cyan" data-target="88%"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Category 2: Shopify & Frontend -->
-        <div class="skill-category-box">
-          <h3 class="skill-cat-title"><i data-lucide="layout"></i> Shopify & Frontend</h3>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>Liquid Template Engine</span>
-              <span>95%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress green" data-target="95%"></div>
-            </div>
-          </div>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>HTML5 & CSS3 / Modern Flex & Grid</span>
-              <span>90%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress" data-target="90%"></div>
-            </div>
-          </div>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>JavaScript ES6+ & GSAP Animations</span>
-              <span>85%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress cyan" data-target="85%"></div>
-            </div>
-          </div>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>Responsive UI & Glassmorphism</span>
-              <span>92%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress" data-target="92%"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Category 3: AI & Growth Marketing -->
-        <div class="skill-category-box">
-          <h3 class="skill-cat-title"><i data-lucide="bot"></i> AI & Growth Marketing</h3>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>AI Integration (Ollama LLMs & Gemini)</span>
-              <span>85%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress cyan" data-target="85%"></div>
-            </div>
-          </div>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>Technical SEO & Google Indexing API</span>
-              <span>90%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress green" data-target="90%"></div>
-            </div>
-          </div>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>Google Ads & Paid Media (PPC)</span>
-              <span>80%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress" data-target="80%"></div>
-            </div>
-          </div>
-
-          <div class="skill-bar-item">
-            <div class="skill-info">
-              <span>Google Tag Manager & Analytics</span>
-              <span>85%</span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-progress" data-target="85%"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         EXPERIENCE (TIMELINE)
-         ========================================================================== -->
-    <section id="experience" class="section-wrapper">
-      <div class="section-head">
-        <span class="section-eyebrow"><i data-lucide="history"></i> Career Path</span>
-        <h2 class="section-title">Work Experience</h2>
-        <p class="section-subtitle">
-          My professional track record architecting custom platforms and delivering results for global brands.
-        </p>
-      </div>
-
-      <div class="modern-timeline">
-        <!-- Entry 1: Shopify Platform -->
-        <div class="timeline-entry-modern">
-          <div class="timeline-node-dot"></div>
-          <div class="timeline-card-content">
-            <span class="timeline-period-badge">2024 – Present • Flagship SaaS</span>
-            <h3 class="timeline-role-title">Lead Software Architect & Shopify Automation Engineer</h3>
-            <div class="timeline-company-name">Proprietary Software: Shopify Agent Platform</div>
-            <ul class="timeline-bullets">
-              <li>Architected and engineered a proprietary Laravel 11 enterprise platform integrating Shopify GraphQL and REST Admin APIs.</li>
-              <li>Built an automated AI SEO engine utilizing Ollama LLMs and Gemini API for bulk metadata, description, and alt-text generation.</li>
-              <li>Developed an in-browser Liquid Theme Studio with live file-tree navigation and snapshot rollback.</li>
-              <li>Engineered a resilient multi-modular ZIP backup engine preserving folder hierarchies for themes, products, media files, and orders.</li>
-              <li>Developed deep-scan duplicate detectors and 0-reference asset identifiers across themes, eliminating store storage overhead.</li>
-              <li>Integrated Google Search Console & Indexing APIs for batch URL crawl diagnostics and automatic re-indexing.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Entry 2: Bright Horizon -->
-        <div class="timeline-entry-modern">
-          <div class="timeline-node-dot"></div>
-          <div class="timeline-card-content">
-            <span class="timeline-period-badge">2023 – Present • Remote</span>
-            <h3 class="timeline-role-title">Junior Web Developer</h3>
-            <div class="timeline-company-name">Bright Horizon Services UK</div>
-            <ul class="timeline-bullets">
-              <li>Spearheaded website development projects, enhancing UX/UI, SEO, and frontend performance.</li>
-              <li>Assisted in front-end and back-end development using HTML, CSS, JavaScript, and PHP.</li>
-              <li>Optimized WordPress sites through custom theme development and plugin integration.</li>
-              <li>Conducted technical SEO audits, increasing organic client traffic by 30%.</li>
-              <li>Enhanced site speed and responsiveness, reducing bounce rates by 20%.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Entry 3: MPM Hobbies -->
-        <div class="timeline-entry-modern">
-          <div class="timeline-node-dot"></div>
-          <div class="timeline-card-content">
-            <span class="timeline-period-badge">Freelance Engagement</span>
-            <h3 class="timeline-role-title">Shopify Developer & Digital Marketer</h3>
-            <div class="timeline-company-name">MPM Hobbies</div>
-            <ul class="timeline-bullets">
-              <li>Designed and developed a Shopify-based e-commerce website, improving navigation and conversion rates.</li>
-              <li>Implemented SEO best practices, generating a 40% boost in organic traffic within six months.</li>
-              <li>Managed Google Ads campaigns, reducing CPC by 30% while improving qualified lead volume.</li>
-              <li>Integrated Google Tag Manager (GTM) and Google Analytics for precise user behavior tracking.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Entry 4: Maesthetic & Beauty -->
-        <div class="timeline-entry-modern">
-          <div class="timeline-node-dot"></div>
-          <div class="timeline-card-content">
-            <span class="timeline-period-badge">Freelance Engagement</span>
-            <h3 class="timeline-role-title">Web Developer & Marketing Specialist</h3>
-            <div class="timeline-company-name">Maesthetic & Beauty</div>
-            <ul class="timeline-bullets">
-              <li>Led Shopify & WordPress development and SEO, driving a 35% organic traffic increase in 3 months.</li>
-              <li>Optimized Google Ads & Meta Ads, improving CTR by 40% while reducing cost-per-click by 25%.</li>
-              <li>Created high-converting landing pages that elevated sales conversion rates by 15%.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         EDUCATION & ACHIEVEMENTS
-         ========================================================================== -->
-    <section class="section-wrapper" style="padding-top: 10px;">
-      <div class="section-head">
-        <span class="section-eyebrow"><i data-lucide="graduation-cap"></i> Academic Foundation</span>
-        <h2 class="section-title">Education & Credentials</h2>
-      </div>
-
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px;">
-        <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 35px 30px; backdrop-filter: var(--glass-blur);">
-          <span style="display: inline-block; background: rgba(44, 152, 240, 0.15); color: #70bbf9; font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 4px 12px; border-radius: var(--radius-full); margin-bottom: 15px;">
-            Bachelor's Degree
-          </span>
-          <h3 style="font-family: var(--font-heading); font-size: 20px; color: #fff; margin-bottom: 8px;">
-            B.E. in Mechanical Engineering
-          </h3>
-          <div style="color: var(--primary); font-size: 14px; font-weight: 600; margin-bottom: 12px;">Francis Xavier Engineering College</div>
-          <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 0;"><strong>CGPA: 7.68</strong> • Comprehensive training in analysis, computational modeling, and engineering design methodologies.</p>
-        </div>
-
-        <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 35px 30px; backdrop-filter: var(--glass-blur);">
-          <span style="display: inline-block; background: rgba(16, 185, 129, 0.15); color: #10b981; font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 4px 12px; border-radius: var(--radius-full); margin-bottom: 15px;">
-            Higher Secondary
-          </span>
-          <h3 style="font-family: var(--font-heading); font-size: 20px; color: #fff; margin-bottom: 8px;">
-            High School Secondary Education
-          </h3>
-          <div style="color: var(--accent-emerald); font-size: 14px; font-weight: 600; margin-bottom: 12px;">State Board of Higher Education</div>
-          <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 0;"><strong>CGPA: 9.2</strong> • Distinction in Mathematics, Computer Science, and Physical Sciences.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         ARTICLES & INSIGHTS
-         ========================================================================== -->
-    <section class="section-wrapper">
-      <div class="section-head">
-        <span class="section-eyebrow"><i data-lucide="book-open"></i> Publications</span>
-        <h2 class="section-title">Articles & Insights</h2>
-        <p class="section-subtitle">
-          Published thoughts on digital strategy, e-commerce velocity, and technical search engine architecture.
-        </p>
-      </div>
-
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px;">
-        <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column;">
-          <img src="images/blog-2.jpg" alt="Article 1" style="width: 100%; height: 180px; object-fit: cover;">
-          <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
-            <span style="font-size: 12px; color: var(--primary); font-weight: 700; text-transform: uppercase; margin-bottom: 8px;">Medium Article</span>
-            <h3 style="font-family: var(--font-heading); font-size: 18px; color: #fff; margin-bottom: 10px;">
-              <a href="https://medium.com/@a.deepak.2000/advanced-digital-marketing-strategies-expert-level-insights-for-2024-1904b883e659" target="_blank" style="color: #fff; text-decoration: none;">
-                Advanced Digital Marketing Strategies: Expert-Level Insights
-              </a>
-            </h3>
-            <p style="font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px; flex-grow: 1;">
-              Optimizing every aspect of your digital strategy for measurable conversion velocity and organic visibility.
-            </p>
-            <a href="https://medium.com/@a.deepak.2000/advanced-digital-marketing-strategies-expert-level-insights-for-2024-1904b883e659" target="_blank" style="color: var(--primary); font-size: 13px; font-weight: 700; text-decoration: none;">
-              Read on Medium ↗
-            </a>
-          </div>
-        </div>
-
-        <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column;">
-          <img src="images/blog-1.jpg" alt="Article 2" style="width: 100%; height: 180px; object-fit: cover;">
-          <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
-            <span style="font-size: 12px; color: var(--accent-indigo); font-weight: 700; text-transform: uppercase; margin-bottom: 8px;">LinkedIn Pulse</span>
-            <h3 style="font-family: var(--font-heading); font-size: 18px; color: #fff; margin-bottom: 10px;">
-              <a href="https://www.linkedin.com/pulse/ultimate-guide-digital-marketing-unlocking-success-age-antony-deepak-ncqfe/" target="_blank" style="color: #fff; text-decoration: none;">
-                The Ultimate Guide to Digital Marketing & Growth
-              </a>
-            </h3>
-            <p style="font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px; flex-grow: 1;">
-              How modern businesses adapt to fast-paced digital channels and automate search traffic capture.
-            </p>
-            <a href="https://www.linkedin.com/pulse/ultimate-guide-digital-marketing-unlocking-success-age-antony-deepak-ncqfe/" target="_blank" style="color: var(--primary); font-size: 13px; font-weight: 700; text-decoration: none;">
-              Read on LinkedIn ↗
-            </a>
-          </div>
-        </div>
-
-        <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column;">
-          <img src="images/blog-3.jpg" alt="Article 3" style="width: 100%; height: 180px; object-fit: cover;">
-          <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
-            <span style="font-size: 12px; color: var(--accent-emerald); font-weight: 700; text-transform: uppercase; margin-bottom: 8px;">Medium Article</span>
-            <h3 style="font-family: var(--font-heading); font-size: 18px; color: #fff; margin-bottom: 10px;">
-              <a href="https://medium.com/@a.deepak.2000/the-ultimate-guide-to-digital-marketing-unlocking-success-in-the-digital-age-4884263522da" target="_blank" style="color: #fff; text-decoration: none;">
-                Unlocking Success in the Digital Age: E-Commerce Velocity
-              </a>
-            </h3>
-            <p style="font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px; flex-grow: 1;">
-              Examining modern web engineering patterns and data pipelines for competitive online retailers.
-            </p>
-            <a href="https://medium.com/@a.deepak.2000/the-ultimate-guide-to-digital-marketing-unlocking-success-in-the-digital-age-4884263522da" target="_blank" style="color: var(--primary); font-size: 13px; font-weight: 700; text-decoration: none;">
-              Read on Medium ↗
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         CONTACT SECTION
-         ========================================================================== -->
-    <section id="contact" class="section-wrapper">
-      <div class="section-head">
-        <span class="section-eyebrow"><i data-lucide="mail"></i> Get In Touch</span>
-        <h2 class="section-title">Let's Build Something Exceptional</h2>
-        <p class="section-subtitle">
-          Have an e-commerce platform to automate, a custom software system to build, or need high-velocity Shopify expertise? Let's connect.
-        </p>
-      </div>
-
-      <div class="contact-grid">
-        <!-- Direct Contact Channels -->
-        <div class="contact-info-card">
-          <h3 style="font-family: var(--font-heading); font-size: 24px; color: #fff; margin-bottom: 15px;">
-            Direct Inquiries
-          </h3>
-          <p style="color: var(--text-muted); font-size: 15px; margin-bottom: 25px;">
-            Feel free to reach out via email, phone, or LinkedIn. I typically respond within 24 hours.
-          </p>
-
-          <a href="mailto:a.deepak.2000@gmail.com" class="contact-channel-item">
-            <div class="contact-channel-icon"><i data-lucide="mail"></i></div>
-            <div>
-              <span style="font-size: 12px; color: var(--text-muted); display: block;">Email</span>
-              <strong style="color: #fff; font-size: 15px;">a.deepak.2000@gmail.com</strong>
-            </div>
-          </a>
-
-          <a href="tel:+919677539243" class="contact-channel-item">
-            <div class="contact-channel-icon"><i data-lucide="phone"></i></div>
-            <div>
-              <span style="font-size: 12px; color: var(--text-muted); display: block;">Phone / WhatsApp</span>
-              <strong style="color: #fff; font-size: 15px;">+91 96775 39243</strong>
-            </div>
-          </a>
-
-          <a href="https://www.linkedin.com/in/antony-deepak-raj" target="_blank" class="contact-channel-item">
-            <div class="contact-channel-icon"><i data-lucide="linkedin"></i></div>
-            <div>
-              <span style="font-size: 12px; color: var(--text-muted); display: block;">LinkedIn</span>
-              <strong style="color: #fff; font-size: 15px;">antony-deepak-raj</strong>
-            </div>
-          </a>
-
-          <a href="https://github.com/Xx-Antony-xX" target="_blank" class="contact-channel-item">
-            <div class="contact-channel-icon"><i data-lucide="github"></i></div>
-            <div>
-              <span style="font-size: 12px; color: var(--text-muted); display: block;">GitHub</span>
-              <strong style="color: #fff; font-size: 15px;">Xx-Antony-xX</strong>
-            </div>
-          </a>
-
-          <div class="contact-channel-item">
-            <div class="contact-channel-icon"><i data-lucide="map-pin"></i></div>
-            <div>
-              <span style="font-size: 12px; color: var(--text-muted); display: block;">Location</span>
-              <strong style="color: #fff; font-size: 15px;">Tuticorin, Tamil Nadu, India</strong>
-            </div>
-          </div>
-        </div>
-
-        <!-- Contact Form -->
-        <div class="contact-form-card">
-          <h3 style="font-family: var(--font-heading); font-size: 24px; color: #fff; margin-bottom: 25px;">
-            Send a Direct Message
-          </h3>
-
-          <form id="modernContactForm">
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-              <div class="form-group-modern">
-                <label class="form-label-modern" for="name">Your Name</label>
-                <input type="text" id="name" class="form-input-modern" placeholder="John Doe" required>
-              </div>
-
-              <div class="form-group-modern">
-                <label class="form-label-modern" for="email">Email Address</label>
-                <input type="email" id="email" class="form-input-modern" placeholder="john@example.com" required>
-              </div>
-            </div>
-
-            <div class="form-group-modern">
-              <label class="form-label-modern" for="subject">Project Type / Subject</label>
-              <input type="text" id="subject" class="form-input-modern" placeholder="Custom Shopify Software, AI Automation, Web App..." required>
-            </div>
-
-            <div class="form-group-modern">
-              <label class="form-label-modern" for="message">Your Message</label>
-              <textarea id="message" class="form-input-modern" placeholder="Tell me about your project goals, timeline, and vision..." rows="5" required></textarea>
-            </div>
-
-            <button type="submit" class="btn-primary-glow btn" style="width: 100%; justify-content: center; cursor: pointer;">
-              Send Message <i data-lucide="send" style="width: 18px; height: 18px;"></i>
-            </button>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ==========================================================================
-       FOOTER
-       ========================================================================== -->
-  <footer class="site-footer">
-    <div class="main-wrapper">
-      <div class="footer-inner">
-        <div class="footer-copyright">
-          &copy; <script>document.write(new Date().getFullYear());</script> <strong>Antony Deepak Raj D</strong>. All Rights Reserved. Engineered with precision.
-        </div>
-
-        <div class="footer-social-links">
-          <a href="https://www.linkedin.com/in/antony-deepak-raj" target="_blank" class="footer-social-link" aria-label="LinkedIn">
-            <i data-lucide="linkedin" style="width: 18px; height: 18px;"></i>
-          </a>
-          <a href="https://github.com/Xx-Antony-xX" target="_blank" class="footer-social-link" aria-label="GitHub">
-            <i data-lucide="github" style="width: 18px; height: 18px;"></i>
-          </a>
-          <a href="mailto:a.deepak.2000@gmail.com" class="footer-social-link" aria-label="Email">
-            <i data-lucide="mail" style="width: 18px; height: 18px;"></i>
-          </a>
-          <a href="#home" class="footer-social-link" aria-label="Back to Top" title="Back to top">
-            <i data-lucide="arrow-up" style="width: 18px; height: 18px;"></i>
-          </a>
-        </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-label"><i></i><b>03</b> What I do</div>
+    <h2 class="h2 reveal-lines"><span class="rl"><span>One person for the store,</span></span><span class="rl"><span>the code <span class="serif">and</span> the growth.</span></span></h2>
+    <div class="bento">
+      <div class="svc w3"><span class="ix">01</span><div><h4>Shopify &amp; store development</h4><p>Custom Liquid themes, Shopify GraphQL &amp; REST APIs, checkout extensibility, 90+ mobile speed and store migrations. OpenCart and WooCommerce too.</p><div class="tags"><span>Shopify Plus</span><span>Liquid</span><span>OpenCart</span><span>WooCommerce</span></div></div></div>
+      <div class="svc w3"><span class="ix">02</span><div><h4>Paid ads that pay back</h4><p>Meta and Google Ads built around what sells: budget moved to winners, weekly creative testing, Performance Max with product feeds.</p><div class="tags"><span>Meta Ads</span><span>Google Ads</span><span>Performance Max</span><span>Retargeting</span></div></div></div>
+      <div class="svc"><span class="ix">03</span><div><h4>Tracking you can trust</h4><p>Pixel and Conversions API set-ups, GTM and UTM tagging, so ad platforms match real orders.</p><div class="tags"><span>GTM</span><span>Conversions API</span><span>GA4</span></div></div></div>
+      <div class="svc"><span class="ix">04</span><div><h4>SEO &amp; AI search</h4><p>Keyword strategy, schema, technical SEO and getting named by ChatGPT, Gemini and Google's AI answers.</p><div class="tags"><span>Search Console</span><span>Schema</span><span>GEO</span></div></div></div>
+      <div class="svc"><span class="ix">05</span><div><h4>Dashboards &amp; reports</h4><p>Interactive sales reports that update themselves from an Excel upload, with monthly and weekly views.</p><div class="tags"><span>JavaScript</span><span>GSAP</span><span>Data viz</span></div></div></div>
+      <div class="svc w3"><span class="ix">06</span><div><h4>Custom software &amp; AI automation</h4><p>Laravel SaaS, internal tools and AI pipelines: bulk SEO copy and alt text with Ollama and Gemini, stock sync, packing lists and invoices.</p><div class="tags"><span>Laravel 11</span><span>PHP 8</span><span>MySQL</span><span>Ollama</span><span>Gemini</span></div></div></div>
+      <div class="svc w3"><span class="ix">07</span><div><h4>Speed, security &amp; uptime</h4><p>Cloudflare WAF rules and DDoS protection that keep the site and mobile app online, plus performance tuning and backups.</p><div class="tags"><span>Cloudflare</span><span>WAF</span><span>Backups</span><span>Core Web Vitals</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-label"><i></i><b>04</b> How I work</div>
+    <h2 class="h2 reveal-lines"><span class="rl"><span>From audit to <span class="serif">growth</span>.</span></span></h2>
+    <div class="process" id="process">
+      <div class="ln"><i id="procLine"></i></div>
+      <div class="step"><div class="b">01</div><h4>Audit</h4><p>Find where sales leak: tracking, ad spend, site speed, checkout and search.</p></div>
+      <div class="step"><div class="b">02</div><h4>Build</h4><p>Fix the store and ship the missing pieces, from themes to custom tools.</p></div>
+      <div class="step"><div class="b">03</div><h4>Automate</h4><p>Replace manual work with scripts, feeds and AI so the team can focus.</p></div>
+      <div class="step"><div class="b">04</div><h4>Grow</h4><p>Measure weekly, move budget to what works and keep testing.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="sec-label"><i></i><b>05</b> Experience</div>
+    <h2 class="h2 reveal-lines"><span class="rl"><span>Where I've <span class="serif">delivered</span>.</span></span></h2>
+    <div class="xp">
+      <div class="xp-item"><div class="hover-bg"></div>
+        <div class="when">Nov 2026 – Present<b>Dubai, UAE</b></div>
+        <div><h4>E-commerce, Marketing &amp; Technology</h4><div class="co">Kosmonte Foods LLC · FMCG Basket</div>
+          <ul><li>Run the OpenCart store, Meta and Google Ads, SEO, tracking and IT for an online grocery business.</li>
+          <li>Moved ad budget to the best campaign and new creatives: cost per Meta sale down 49%, return on ad spend 1.96× → 3.48×.</li>
+          <li>Removed duplicate purchase events so Meta's numbers matched real orders.</li>
+          <li>Built an interactive sales report with Excel upload, plus packing-list, invoice and compliance tools.</li></ul></div>
+        <span class="pill">+26% sales</span></div>
+      <div class="xp-item"><div class="hover-bg"></div>
+        <div class="when">2024 – Present<b>Flagship SaaS</b></div>
+        <div><h4>Lead Software Architect</h4><div class="co">Shopify Agent Platform</div>
+          <ul><li>Built a Laravel 11 platform on the Shopify GraphQL and REST Admin APIs.</li>
+          <li>AI SEO engine with Ollama and Gemini for bulk metadata, descriptions and alt text.</li>
+          <li>In-browser Liquid theme studio, multi-modular ZIP backups and Google Indexing diagnostics.</li></ul></div>
+        <span class="pill">Laravel 11</span></div>
+      <div class="xp-item"><div class="hover-bg"></div>
+        <div class="when">2023 – Present<b>Remote</b></div>
+        <div><h4>Web Developer</h4><div class="co">Bright Horizon Services, UK</div>
+          <ul><li>Custom WordPress themes and plugins with better UX and front-end speed.</li>
+          <li>Technical SEO audits that grew organic traffic by 30% and cut bounce rate by 20%.</li></ul></div>
+        <span class="pill">+30% organic</span></div>
+      <div class="xp-item"><div class="hover-bg"></div>
+        <div class="when">Freelance</div>
+        <div><h4>Shopify Developer &amp; Digital Marketer</h4><div class="co">MPM Hobbies</div>
+          <ul><li>Designed and built the Shopify store and its navigation for better conversion.</li>
+          <li>40% more organic traffic in six months; Google Ads cost per click down 30%.</li></ul></div>
+        <span class="pill">+40% organic</span></div>
+      <div class="xp-item"><div class="hover-bg"></div>
+        <div class="when">Freelance</div>
+        <div><h4>Web Developer &amp; Marketing Specialist</h4><div class="co">Maesthetic &amp; Beauty</div>
+          <ul><li>Shopify and WordPress development with SEO: 35% more organic traffic in 3 months.</li>
+          <li>Google and Meta Ads: 40% better click-through, 25% lower cost per click, 15% higher conversion.</li></ul></div>
+        <span class="pill">+35% organic</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-label"><i></i><b>06</b> About</div>
+    <div class="about-grid">
+      <p class="about-big" id="aboutBig">I'm a mechanical engineer turned software engineer. I take apart a business the way I'd take apart a machine: find where it loses energy, rebuild that part and measure the result. For online stores that means faster sites, honest tracking, ads that pay back and tools that save the team hours every week.</p>
+      <div class="pillars">
+        <div class="pillar"><div class="ic">{ }</div><div><h4>Engineer first</h4><p>B.E. Mechanical Engineering, Francis Xavier Engineering College. Laravel, PHP, JavaScript and Shopify APIs every day.</p></div></div>
+        <div class="pillar"><div class="ic">↗</div><div><h4>Growth-minded</h4><p>I judge work by sales, orders and customers, not by how clever the code is.</p></div></div>
+        <div class="pillar"><div class="ic">✦</div><div><h4>AI where it helps</h4><p>Ollama, Gemini and Claude for SEO copy, data clean-up and reports, always checked by hand.</p></div></div>
       </div>
     </div>
-  </footer>
+    <div class="skills" id="skills">
+      <div class="skill-row" data-dir="-1"><span><i style="background:#96BF48"></i>Shopify &amp; Liquid</span><span><i style="background:#D4FF3A"></i>OpenCart</span><span><i style="background:#7C5CFF"></i>Laravel 11</span><span><i style="background:#3EE6FF"></i>PHP 8</span><span><i style="background:#FF5CA8"></i>JavaScript ES6+</span><span><i style="background:#D4FF3A"></i>GSAP</span><span><i style="background:#96BF48"></i>WordPress</span><span><i style="background:#7C5CFF"></i>MySQL</span><span><i style="background:#3EE6FF"></i>GraphQL</span></div>
+      <div class="skill-row" data-dir="1"><span><i style="background:#3EE6FF"></i>Meta Ads</span><span><i style="background:#FF5CA8"></i>Google Ads</span><span><i style="background:#D4FF3A"></i>Performance Max</span><span><i style="background:#7C5CFF"></i>GTM &amp; GA4</span><span><i style="background:#96BF48"></i>Search Console</span><span><i style="background:#3EE6FF"></i>Technical SEO</span><span><i style="background:#FF5CA8"></i>Cloudflare</span><span><i style="background:#D4FF3A"></i>Ollama &amp; Gemini</span><span><i style="background:#7C5CFF"></i>Excel automation</span></div>
+    </div>
+    <div class="duo">
+      <div class="card"><span class="sm">Education</span><h4>B.E. Mechanical Engineering</h4><p>Francis Xavier Engineering College · CGPA 7.68</p><p style="margin-top:14px">Higher Secondary · CGPA 9.2 · distinction in Mathematics, Computer Science and Physical Sciences.</p></div>
+      <div class="card"><span class="sm">Writing</span>
+        <div class="posts">
+          <a class="post" href="https://medium.com/@a.deepak.2000/advanced-digital-marketing-strategies-expert-level-insights-for-2024-1904b883e659" target="_blank" rel="noopener"><div><b>Advanced Digital Marketing Strategies</b><br><span>Medium</span></div><span class="arr">↗</span></a>
+          <a class="post" href="https://www.linkedin.com/pulse/ultimate-guide-digital-marketing-unlocking-success-age-antony-deepak-ncqfe/" target="_blank" rel="noopener"><div><b>The Ultimate Guide to Digital Marketing</b><br><span>LinkedIn</span></div><span class="arr">↗</span></a>
+          <a class="post" href="https://medium.com/@a.deepak.2000/the-ultimate-guide-to-digital-marketing-unlocking-success-in-the-digital-age-4884263522da" target="_blank" rel="noopener"><div><b>Unlocking Success in the Digital Age</b><br><span>Medium</span></div><span class="arr">↗</span></a>
+        </div></div>
+    </div>
+  </div>
+</section>
 
-  <!-- Scripts -->
-  <!-- Local GSAP Core & ScrollTrigger (with CDN Fallbacks) -->
-  <script src="js/gsap.min.js"></script>
-  <script src="js/ScrollTrigger.min.js"></script>
-  <!-- Lucide Icons -->
-  <script src="js/lucide.min.js"></script>
-  <!-- Modern Animations Engine -->
-  <script src="js/animations.js"></script>
+<section class="contact" id="contact">
+  <div class="glow g1" style="left:30%;top:10%;right:auto"></div>
+  <div class="wrap">
+    <div class="sec-label"><i></i><b>07</b> Contact</div>
+    <h2 class="big reveal-lines"><span class="rl"><span>Let's build</span></span><span class="rl"><span>something that <span class="serif grad">sells.</span></span></span></h2>
+    <div class="contact-grid">
+      <div>
+        <a href="mailto:a.deepak.2000@gmail.com" class="mail-btn magnetic" data-cursor="Email">Email<br>me →</a>
+        <div class="links-list">
+          <a href="mailto:a.deepak.2000@gmail.com">a.deepak.2000@gmail.com <span>Email</span></a>
+          <a href="tel:+919677539243">+91 96775 39243 <span>Phone / WhatsApp</span></a>
+          <a href="https://www.linkedin.com/in/antony-deepak-raj" target="_blank" rel="noopener">antony-deepak-raj <span>LinkedIn ↗</span></a>
+          <a href="https://github.com/Xx-Antony-xX" target="_blank" rel="noopener">Xx-Antony-xX <span>GitHub ↗</span></a>
+        </div>
+      </div>
+      <form action="sendmail.php" method="post">
+        <div class="f"><label for="n">Your name</label><input id="n" name="name" required></div>
+        <div class="f"><label for="e">Email</label><input id="e" name="email" type="email" required></div>
+        <div class="f"><label for="s">What do you need?</label><input id="s" name="subject" placeholder="Shopify store, ads, SEO, custom tool…"></div>
+        <div class="f"><label for="m">Message</label><textarea id="m" name="message" required></textarea></div>
+        <button class="btn btn-lime magnetic" type="submit"><span class="fill"></span>Send message <span class="arr">→</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row"><span>© 2026 Antony Deepak Raj D</span><span>Dubai <span id="clock">--:--</span> GST</span><a href="#home">Back to top ↑</a></div>
+    <div class="giant" id="giant" aria-hidden="true">Antony Deepak</div>
+  </div>
+</footer>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/v2.js"></script>
 </body>
-
 </html>
