@@ -196,8 +196,8 @@
   /* ---------- featured dashboard bars ---------- */
   function dash(){
     const svg=$('#dashSvg'); if (!svg) return;
-    const vals=[106,84,86,108,114,113,108,104,151,181,127,101];   // weekly sales per day, Oct average = 100
-    const W=440,H=210,base=118, max=190, top=12, bottom=200;
+    const vals=[108,86,86,108,113,112,108,103,150,181,127,101,243];   // weekly sales per day, Oct average = 100
+    const W=440,H=210,base=128, max=260, top=12, bottom=200;
     const y=v=>bottom-(v/max)*(bottom-top);
     const step=W/vals.length, bw=step*.56, g=$('#dashBars');
     vals.forEach((v,i)=>{ const r=document.createElementNS('http://www.w3.org/2000/svg','rect');
