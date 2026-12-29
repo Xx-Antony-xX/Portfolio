@@ -1,312 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Shopify Agent Platform - Proprietary SaaS Case Study | Antony Deepak Raj</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Technical Case Study: Shopify Agent Platform — An industrial-grade E-Commerce Automation, AI SEO generation, and Liquid Theme Studio platform engineered with Laravel 11 by Antony Deepak Raj." />
-  <meta name="author" content="Antony Deepak Raj" />
-
-  <!-- Favicon -->
-  <link rel="shortcut icon" href="favicon.ico">
-
-  <!-- Modern Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Modern Stylesheet -->
-  <link rel="stylesheet" href="css/modern.css">
-
-  <style>
-    .case-hero-card {
-      background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 27, 75, 0.95) 100%);
-      border: 1px solid rgba(99, 102, 241, 0.35);
-      border-radius: var(--radius-lg);
-      padding: 55px 45px;
-      margin-top: 100px;
-      margin-bottom: 40px;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
-    }
-    .case-spec-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 20px;
-      padding-top: 25px;
-      margin-top: 30px;
-      border-top: 1px solid var(--border-subtle);
-    }
-    .case-spec-item span {
-      display: block;
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      color: var(--text-muted);
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-    .case-spec-item strong {
-      color: #fff;
-      font-size: 14.5px;
-      font-weight: 600;
-    }
-    .arch-code-block {
-      background: #030712;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: var(--radius-md);
-      padding: 24px;
-      font-family: var(--font-mono);
-      font-size: 13.5px;
-      color: #cbd5e1;
-      margin: 25px 0;
-      line-height: 1.7;
-      overflow-x: auto;
-    }
-    .arch-code-block strong {
-      color: #38bdf8;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify Agent Platform case study — Antony Deepak Raj</title>
+<meta name="description" content="How Antony Deepak Raj built the Shopify Agent Platform: AI SEO, a Liquid theme editor, store backups and Google indexing checks in one Laravel 11 app.">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/v2.css">
+<style>
+.cs-hero h1 .line{padding-bottom:.18em;margin-bottom:-.18em}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:34px;counter-reset:f}
+.node{position:relative;padding:22px;border-radius:20px;border:1px solid var(--line2);background:#0A0C10;min-height:150px}
+.node span{font:600 12px var(--mono);color:var(--lime)}
+.node b{display:block;font:700 19px/1.15 var(--display);letter-spacing:-.025em;margin:12px 0 6px}
+.node p{color:var(--muted);font-size:14px;line-height:1.5}
+.node+.node::before{content:"→";position:absolute;left:-26px;top:50%;translate:0 -50%;color:var(--lime);font-size:18px}
+.node:last-child{background:var(--lime);border-color:var(--lime);color:#0A0B07}.node:last-child span,.node:last-child p{color:#0A0B07}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tags span{padding:7px 13px;border-radius:999px;border:1px solid var(--line2);font:500 13px var(--mono);color:var(--muted)}
+#flowSeg{max-width:100%;overflow-x:auto}#flowSeg button{white-space:nowrap}#flowSeg button.on{background:var(--lime)}
+@media (max-width:900px){.flow{grid-template-columns:1fr;gap:30px}.node{min-height:0}.node+.node::before{content:"↓";left:24px;top:-15px}}
+</style>
 </head>
+<body data-page="case">
+<div class="cursor" id="cursor"></div><div class="cursor-ring" id="ring"></div>
+<div class="noise"></div>
+<div class="mbar" id="mbar"><a class="main" href="index.html#contact">Hire me →</a><a href="https://wa.me/971565232533" target="_blank" rel="noopener">WhatsApp</a><a href="index.html#work">More work</a></div>
+<div class="progress" id="progress"></div>
 
-<body>
-  <!-- Ambient Glows -->
-  <div class="ambient-glow ambient-glow-1"></div>
-  <div class="ambient-glow ambient-glow-2"></div>
-  <div class="bg-grid-pattern"></div>
+<nav class="nav" id="nav">
+  <a href="index.html" class="logo magnetic">AD<i></i></a>
+  <ul>
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#modules">Modules</a></li>
+    <li><a href="#system">System</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:14px">
+    <a href="index.html#contact" class="btn btn-lime magnetic"><span class="fill"></span>Hire me <span class="arr">→</span></a>
+  </div>
+</nav>
 
-  <!-- Navigation -->
-  <header class="site-navbar">
-    <div class="navbar-inner">
-      <a href="index.html#home" class="site-brand">
-        <div class="brand-monogram">AD</div>
-        <div class="brand-text">
-          <span class="brand-name">Antony Deepak</span>
-          <span class="brand-status"><span class="status-dot"></span> Case Study</span>
-        </div>
-      </a>
+<header class="cs-hero">
+  <div class="glow g1" style="right:-160px;top:-100px;position:absolute"></div>
+  <div class="wrap" style="position:relative;z-index:2">
+    <a href="index.html#work" class="kicker" style="text-decoration:none">← All work &nbsp;·&nbsp; <b>Case study</b></a>
+    <h1>
+      <span class="line" style="display:block;overflow:hidden"><span style="display:inline-block">Shopify Agent:</span></span>
+      <span class="line" style="display:block;overflow:hidden"><span style="display:inline-block">big stores, run</span></span>
+      <span class="line" style="display:block;overflow:hidden"><span style="display:inline-block">from <span class="serif grad">one place</span>.</span></span>
+    </h1>
+    <p class="p-lead">Shopify Agent Platform is my own web app for running large Shopify stores. It writes SEO text with AI, edits theme code in the browser, backs up the whole store and checks what Google has indexed.</p>
+    <div class="cs-meta">
+      <div><span>My role</span><b>Lead Software Architect</b></div>
+      <div><span>Built with</span><b>Laravel 11 · PHP 8.1+ · MySQL</b></div>
+      <div><span>Shopify</span><b>GraphQL &amp; REST Admin API</b></div>
+      <div><span>AI</span><b>Ollama local models · Gemini</b></div>
+    </div>
+  </div>
+</header>
 
-      <ul class="nav-links-desktop">
-        <li class="nav-link-item"><a href="index.html#home">Home</a></li>
-        <li class="nav-link-item"><a href="index.html#flagship" class="highlight">Flagship SaaS</a></li>
-        <li class="nav-link-item"><a href="index.html#projects">All Projects</a></li>
-        <li class="nav-link-item"><a href="index.html#skills">Skills</a></li>
-        <li class="nav-link-item"><a href="index.html#contact">Contact</a></li>
-      </ul>
+<main class="wrap">
+  <section id="overview" style="padding-top:30px">
+    <div class="sec-label"><i></i><b>01</b> Overview</div>
+    <h2 class="h2 reveal-lines"><span class="rl"><span>What's <span class="serif">inside</span>.</span></span></h2>
+    <div class="results">
+      <div class="res"><div class="sp"></div><b class="up" data-to="6">0</b><p>Tools in one platform</p></div>
+      <div class="res"><div class="sp"></div><b class="up" data-to="7">0</b><p>Parts of a store it can back up</p></div>
+      <div class="res"><div class="sp"></div><b class="dn" data-to="2">0</b><p>AI engines, so one can take over from the other</p></div>
+      <div class="res"><div class="sp"></div><b class="dn" data-to="3">0</b><p>Image compression services connected</p></div>
+    </div>
+  </section>
 
-      <div class="nav-actions">
-        <a href="index.html#projects" class="btn-nav-action btn-nav-outline">
-          <i data-lucide="arrow-left"></i> Back to Portfolio
-        </a>
+  <section id="modules">
+    <div class="cs-block">
+      <h3>The <span class="serif">problem</span></h3>
+      <div class="txt">
+        <p>Stores with tens of thousands of variants outgrow the normal Shopify admin. Writing SEO text and alt text by hand for <b>5,000+ products</b> takes far too long.</p>
+        <p>Theme edits have <b>no detailed version history or instant undo</b>. Full backups run out of time or memory before they finish.</p>
+        <p>Old images nobody uses pile up, and it's hard to tell which ones are <b>safe to delete</b>.</p>
       </div>
     </div>
-  </header>
-
-  <main class="main-wrapper">
-    <!-- Hero Showcase Header -->
-    <div class="case-hero-card">
-      <span class="flagship-badge">
-        <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i> Enterprise E-Commerce SaaS Architecture
-      </span>
-      <h1 class="hero-title" style="margin-bottom: 15px; font-size: clamp(32px, 4.5vw, 54px);">
-        Shopify Agent Platform
-      </h1>
-      <p class="hero-description" style="max-width: 850px; margin-bottom: 0;">
-        An industrial-grade E-Commerce Automation, AI-Powered SEO Generation, and Store Architecture Platform built with Laravel 11, Shopify GraphQL/REST APIs, Local & Cloud LLMs, and Multi-Modular Backup Engines.
-      </p>
-
-      <div class="case-spec-grid">
-        <div class="case-spec-item">
-          <span>Role & Architecture</span>
-          <strong>Lead Software Architect & Engineer</strong>
-        </div>
-        <div class="case-spec-item">
-          <span>Core Framework</span>
-          <strong>Laravel 11 / PHP 8.1+ / MySQL</strong>
-        </div>
-        <div class="case-spec-item">
-          <span>E-Commerce APIs</span>
-          <strong>Shopify GraphQL & REST Admin API</strong>
-        </div>
-        <div class="case-spec-item">
-          <span>Artificial Intelligence</span>
-          <strong>Ollama Local LLMs & Gemini Pro API</strong>
-        </div>
+    <div class="cs-block">
+      <h3>What I <span class="serif">built</span></h3>
+      <div class="moves">
+        <div class="move"><div class="k">01</div><div><h4>AI SEO and alt text</h4><p>Writes meta descriptions and image alt text in batches. It uses local Ollama models or the Gemini API, and switches to the other if one fails.</p><span class="out">→ Ollama · Gemini · batch queue</span></div></div>
+        <div class="move"><div class="k">02</div><div><h4>Theme editor in the browser</h4><p>Edit templates, sections, snippets and locales with a file tree and code highlighting, then send changes straight to Shopify. Snapshots let you roll back.</p><span class="out">→ Shopify Asset API · Liquid</span></div></div>
+        <div class="move"><div class="k">03</div><div><h4>Full store backups</h4><p>Saves themes, products, files, variants, collections, orders and customers into tidy ZIP folders. It works in small chunks, so big stores don't time out.</p><span class="out">→ ZipArchive · chunked streaming</span></div></div>
+        <div class="move"><div class="k">04</div><div><h4>Unused media scanner</h4><p>Checks every Liquid template and metafield to find files nothing points to, and compresses the images you keep.</p><span class="out">→ TinyPNG · ImageKit · Cloudinary</span></div></div>
+        <div class="move"><div class="k">05</div><div><h4>Google indexing checks</h4><p>Checks the live indexing status of thousands of store URLs in batches and asks Google to crawl them again.</p><span class="out">→ Search Console · Indexing API</span></div></div>
+        <div class="move"><div class="k">06</div><div><h4>Redirects and metafields</h4><p>Manages 301 and 302 redirects in bulk with CSV import and export, backs up menus and shows metafields in a clear layout.</p><span class="out">→ CSV · metafields · metaobjects</span></div></div>
       </div>
     </div>
+  </section>
 
-    <!-- Featured Showcase Image -->
-    <div style="border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-subtle); box-shadow: 0 20px 50px rgba(0,0,0,0.6); margin-bottom: 60px;">
-      <img src="images/shopify-project.jpg" alt="Shopify Agent Platform Banner" style="width: 100%; height: auto; display: block;">
-    </div>
-
-    <!-- The Problem & Solution -->
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-bottom: 70px;">
-      <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 40px; backdrop-filter: var(--glass-blur);">
-        <span class="section-eyebrow"><i data-lucide="alert-circle"></i> The Bottleneck</span>
-        <h3 style="font-family: var(--font-heading); font-size: 24px; color: #fff; margin-bottom: 16px;">The Challenge</h3>
-        <p style="color: var(--text-sub); line-height: 1.8; font-size: 15px; margin-bottom: 12px;">
-          High-volume Shopify stores with tens of thousands of variants, custom Liquid templates, and extensive media libraries face severe operational hurdles:
-        </p>
-        <ul style="color: var(--text-muted); font-size: 14.5px; line-height: 1.8; padding-left: 20px;">
-          <li>Manual SEO metadata and alt-text writing across 5,000+ products is time-prohibitive.</li>
-          <li>Liquid theme edits in Shopify admin lack granular version control and instantaneous rollback.</li>
-          <li>Store backups hit PHP execution timeouts and memory overflows.</li>
-          <li>Unreferenced orphan media assets bloat storage costs and slow down store performance.</li>
-        </ul>
-      </div>
-
-      <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 40px; backdrop-filter: var(--glass-blur);">
-        <span class="section-eyebrow" style="color: var(--accent-emerald);"><i data-lucide="check-circle"></i> The Solution</span>
-        <h3 style="font-family: var(--font-heading); font-size: 24px; color: #fff; margin-bottom: 16px;">The Engineering Vision</h3>
-        <p style="color: var(--text-sub); line-height: 1.8; font-size: 15px; margin-bottom: 12px;">
-          Antony engineered a proprietary, standalone web platform that bridges custom business logic, automated AI pipelines, and deep Shopify administrative protocols:
-        </p>
-        <ul style="color: var(--text-muted); font-size: 14.5px; line-height: 1.8; padding-left: 20px;">
-          <li>Bulk AI-driven SEO description and alt-text injection with dual LLM failover.</li>
-          <li>In-browser Liquid Theme Studio with file-tree browsing and direct API deployment.</li>
-          <li>Chunked multi-modular ZIP backup engine preserving full directory trees without timeouts.</li>
-          <li>Deep-scan 0-reference asset detection eliminating dead files across themes and metafields.</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Core Modules Grid -->
-    <div class="section-head">
-      <span class="section-eyebrow"><i data-lucide="grid"></i> Platform Breakdown</span>
-      <h2 class="section-title">Core Software Modules</h2>
-    </div>
-
-    <div class="services-grid" style="margin-bottom: 70px;">
-      <div class="service-card">
-        <div class="service-icon-box"><i data-lucide="sparkles"></i></div>
-        <h3>AI SEO & Alt-Text Generator</h3>
-        <p>Automated batch generation of high-converting meta descriptions and SEO-tailored image alt-texts utilizing local Ollama models and cloud Gemini API.</p>
-        <div class="service-tech-tags">
-          <span class="service-tag">Ollama LLMs</span>
-          <span class="service-tag">Gemini API</span>
-          <span class="service-tag">Batch Queue</span>
+  <section id="system">
+    <div class="cs-block" style="grid-template-columns:1fr">
+      <div class="chart-card">
+        <div class="chart-head">
+          <div><h4>How a job runs</h4><p>Pick a job to follow it through the system.</p></div>
+          <div class="seg" id="flowSeg" role="group" aria-label="Choose a job">
+            <button data-k="seo" class="on" aria-pressed="true">AI SEO</button><button data-k="theme" aria-pressed="false">Theme edit</button><button data-k="backup" aria-pressed="false">Backup</button><button data-k="index" aria-pressed="false">Indexing</button>
+          </div>
         </div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon-box"><i data-lucide="code-2"></i></div>
-        <h3>In-Browser Liquid Theme Studio</h3>
-        <p>Syntax-aware Shopify Liquid code editor with file-tree navigation directly in the browser. Modifies templates, sections, snippets, and locales with live rollback snapshots.</p>
-        <div class="service-tech-tags">
-          <span class="service-tag">Shopify Asset API</span>
-          <span class="service-tag">Liquid Engine</span>
-        </div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon-box"><i data-lucide="archive"></i></div>
-        <h3>Multi-Modular ZIP Backup Engine</h3>
-        <p>Archives selected store modules into organized folders: Themes (preserving complete nested directory structure), Products, Files, Variants, Collections, Orders, and Customers with zero timeout limits.</p>
-        <div class="service-tech-tags">
-          <span class="service-tag">ZipArchive</span>
-          <span class="service-tag">Chunked Streaming</span>
-        </div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon-box"><i data-lucide="search-check"></i></div>
-        <h3>Smart Media & 0-Reference Scanner</h3>
-        <p>Identifies unused or orphan files across all Liquid templates and metafields. Integrates TinyPNG, ImageKit, and Cloudinary pipelines for smart image compression.</p>
-        <div class="service-tech-tags">
-          <span class="service-tag">TinyPNG</span>
-          <span class="service-tag">Cloudinary</span>
-          <span class="service-tag">Deep GID Matching</span>
-        </div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon-box"><i data-lucide="globe"></i></div>
-        <h3>Google Services & Indexing Diagnostics</h3>
-        <p>Direct integration with Google Search Console and Google Indexing API. Inspects live indexing status for thousands of store URLs in batch and triggers immediate re-indexing.</p>
-        <div class="service-tech-tags">
-          <span class="service-tag">Google Indexing API</span>
-          <span class="service-tag">Search Console</span>
-        </div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon-box"><i data-lucide="refresh-cw"></i></div>
-        <h3>Catalog & Redirections Hub</h3>
-        <p>Advanced bulk management for 301/302 URL redirects with CSV import/export, Shopify navigation menu backup, and a custom metafield inspector providing clean visual breakdowns of metaobjects.</p>
-        <div class="service-tech-tags">
-          <span class="service-tag">301 Redirects</span>
-          <span class="service-tag">Metafields Manager</span>
+        <div class="flow" id="flow" aria-live="polite">
+          <div class="node"><span>Browser</span><b>Choose products</b><p>Pick what needs SEO or alt text.</p></div>
+          <div class="node"><span>Laravel 11</span><b>SEO controller</b><p>Queues the batch and picks the AI engine.</p></div>
+          <div class="node"><span>AI</span><b>Ollama or Gemini</b><p>Writes the text. The other takes over if one fails.</p></div>
+          <div class="node"><span>Shopify</span><b>Text saved</b><p>Sent to the store through the Admin API.</p></div>
         </div>
       </div>
     </div>
-
-    <!-- Technical Architecture Diagram -->
-    <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 45px; backdrop-filter: var(--glass-blur); margin-bottom: 70px;">
-      <span class="section-eyebrow"><i data-lucide="layers"></i> Architecture</span>
-      <h2 class="section-title">System Architecture & Data Flow</h2>
-
-      <div class="arch-code-block">
-<strong>[CLIENT BROWSER]</strong> Blade UI • GSAP ScrollTrigger • Asynchronous AJAX Grids • Lucide Icons
-       │
-       ▼ (HTTPS REST / SSE Streaming)
-<strong>[LARAVEL 11 CORE]</strong>
-  ├── Auth & Token Encryption Services
-  ├── BackupController (Chunked Stream Dispatcher)
-  ├── LiquidCodeController (Shopify Asset API Bridge)
-  └── SEOController (Multi-Model LLM Orchestrator)
-       │
-       ├──► <strong>[SHOPIFY ADMIN API]</strong> (GraphQL & REST 2024-04)
-       ├──► <strong>[LOCAL OLLAMA ENGINE]</strong> (Local Llama 3 / Mistral LLMs)
-       ├──► <strong>[GOOGLE CLOUD]</strong> (Search Console & Indexing API v3)
-       └──► <strong>[MEDIA CDNs]</strong> (TinyPNG / ImageKit / Cloudinary)
-       │
-       ▼
-<strong>[DATA PERSISTENCE]</strong> MySQL Storage • Chunked ZIP Generator • Disks
+    <div class="cs-block">
+      <h3>Under the <span class="serif">hood</span></h3>
+      <div class="txt">
+        <p>A <b>Laravel 11 core</b> sits between the browser and every outside service. Each big job has its own controller, and Shopify access tokens are <b>encrypted</b>.</p>
+        <p>Long jobs stream their progress to the page, so you can see what's happening. Data lives in MySQL, and backups are written to disk as ZIP files.</p>
+        <div class="tags"><span>Laravel 11</span><span>MySQL</span><span>Shopify GraphQL</span><span>Shopify REST</span><span>Ollama</span><span>Llama 3</span><span>Mistral</span><span>Gemini</span><span>Search Console</span><span>SSE</span><span>GSAP</span></div>
       </div>
     </div>
+  </section>
 
-    <!-- Bottom CTA Card -->
-    <div class="case-hero-card" style="text-align: center; margin-bottom: 80px;">
-      <h2 style="color: #fff; font-size: 32px; font-weight: 800; margin-bottom: 14px;">Ready to Engineer Your Next E-Commerce Platform?</h2>
-      <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 30px; font-size: 16px;">
-        Let's discuss custom Shopify SaaS, automated AI workflows, or high-performance web systems.
-      </p>
-      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-        <a href="index.html#contact" class="btn-primary-glow btn">
-          Get In Touch <i data-lucide="mail"></i>
-        </a>
-        <a href="index.html#projects" class="btn-secondary-glass btn">
-          View All Projects
-        </a>
-      </div>
-    </div>
-  </main>
+  <div class="next-cta">
+    <h3>Need a tool like<br>this for your store?</h3>
+    <a href="index.html#contact" class="btn magnetic"><span class="fill"></span>Let's talk <span class="arr">→</span></a>
+  </div>
+</main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="main-wrapper">
-      <div class="footer-inner">
-        <div class="footer-copyright">
-          &copy; <script>document.write(new Date().getFullYear());</script> Antony Deepak Raj D. Case Study • Shopify Agent Platform.
-        </div>
-        <div class="footer-social-links">
-          <a href="https://www.linkedin.com/in/antony-deepak-raj" target="_blank" class="footer-social-link"><i data-lucide="linkedin"></i></a>
-          <a href="https://github.com/Xx-Antony-xX" target="_blank" class="footer-social-link"><i data-lucide="github"></i></a>
-          <a href="index.html#home" class="footer-social-link"><i data-lucide="arrow-up"></i></a>
-        </div>
-      </div>
-    </div>
-  </footer>
+<footer>
+  <div class="wrap">
+    <div class="row"><span>© 2026 Antony Deepak Raj D</span><span>Dubai <span id="clock">--:--</span> GST</span><a href="index.html">← Back home</a></div>
+    <div class="giant" id="giant" aria-hidden="true">Shopify Agent</div>
+  </div>
+</footer>
 
-  <!-- Scripts -->
-  <script src="js/gsap.min.js"></script>
-  <script src="js/ScrollTrigger.min.js"></script>
-  <script src="js/lucide.min.js"></script>
-  <script src="js/animations.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/v2.js"></script>
+<script>
+(function(){
+  const flow=document.getElementById('flow'), btns=[...document.querySelectorAll('#flowSeg button')];
+  const F={seo:flow.innerHTML};
+  const make=a=>a.map(n=>'<div class="node"><span>'+n[0]+'</span><b>'+n[1]+'</b><p>'+n[2]+'</p></div>').join('');
+  F.theme=make([['Browser','Edit the code','Open a file from the tree and change it.'],['Laravel 11','Snapshot first','Keeps the old version so you can roll back.'],['Shopify','Asset API','Sends the changed file to the theme.'],['Store','Theme updated','The change is in place, with undo ready.']]);
+  F.backup=make([['Browser','Pick the parts','Themes, products, orders and more.'],['Laravel 11','Backup controller','Splits the work into small chunks.'],['Shopify','Admin API','Reads the store data piece by piece.'],['Disk','ZIP ready','Everything in tidy folders.']]);
+  F.index=make([['Browser','Choose URLs','Pick the store pages to check.'],['Laravel 11','Batch check','Works through the list in groups.'],['Google','Search Console','Returns the live status of each page.'],['Google','Crawl requested','Sent through the Indexing API.']]);
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
+    flow.innerHTML=F[b.dataset.k];
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches) gsap.from(flow.children,{y:24,opacity:0,stagger:.1,duration:.7,ease:'expo.out'});
+  }));
+})();
+</script>
 </body>
-
 </html>
