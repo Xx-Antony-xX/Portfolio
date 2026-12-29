@@ -25,6 +25,23 @@
 .shot .zoom{transform:scale(1.24);transform-origin:100% 0}
 .shot figcaption{padding:16px 8px 6px;color:var(--muted);font-size:14.5px}.shot figcaption b{display:block;font:700 19px var(--display);letter-spacing:-.02em;color:var(--ink);margin-bottom:3px}
 @media (max-width:900px){.shots{grid-template-columns:1fr}}
+.tk{display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px;margin-top:36px}
+.tl{display:grid;gap:4px;align-content:start}.tl small{font:500 12px var(--mono);color:var(--dim);padding:14px 16px 4px}.tl small:first-child{padding-top:0}
+.tl button{display:flex;justify-content:space-between;align-items:center;min-height:46px;padding:0 16px;border-radius:14px;font:600 16px var(--display);color:var(--muted);text-align:left;transition:background .25s,color .25s}
+.tl button::after{content:"→";opacity:0;translate:-8px 0;transition:.25s}.tl button:hover{background:var(--card2);color:var(--ink)}
+.tl button[aria-selected=true]{background:var(--lime);color:#0A0B07}.tl button[aria-selected=true]::after{opacity:1;translate:0 0}
+.tl button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.tp{border-radius:28px;border:1px solid var(--line2);background:linear-gradient(150deg,rgba(124,92,255,.22),rgba(212,255,58,.05) 60%),#0A0C10;padding:clamp(18px,2.6vw,34px);display:grid;grid-template-rows:1fr auto;gap:26px;min-height:590px}
+.tv{display:grid;place-items:center;min-height:270px}
+.mk{width:min(540px,100%);border-radius:18px;border:1px solid var(--line2);background:#07080B;padding:18px;display:grid;gap:10px;font-size:14px;color:var(--muted);box-shadow:0 30px 60px -25px #000}
+.mk>*{min-width:0}.mk .r{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 14px;border-radius:11px;background:var(--card2)}
+.mk b{color:var(--ink);font-weight:600}.mk i{font:600 12px var(--mono);color:var(--lime);white-space:nowrap}.mk i.w{color:#FFB454}
+.mk .me{justify-self:end;background:var(--violet);color:#fff;padding:10px 14px;border-radius:14px 14px 4px 14px}
+.mk .g{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.mk .bar2{height:12px;border-radius:6px;background:var(--lime)}
+.mk code{font:500 13px/1.8 var(--mono);color:#B9C2D0;white-space:pre-wrap}.mk em{color:var(--cyan);font-style:normal}
+.tp h4{font:700 clamp(26px,2.8vw,38px)/1.05 var(--display);letter-spacing:-.04em;margin-bottom:10px}.tp .d{color:var(--muted);font-size:17px;max-width:60ch}
+.tp ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tp li{padding:7px 13px;border-radius:999px;background:var(--card2);font-size:14px}
+@media (max-width:900px){.tk{grid-template-columns:minmax(0,1fr)}.tl{display:flex;overflow-x:auto;gap:8px;padding-bottom:6px;scrollbar-width:none}.tl small,.tl button::after{display:none}.tl button{flex:none;background:var(--card2);border-radius:999px}.tp{min-height:0}.tv{min-height:0}}
 #flowSeg{max-width:100%;overflow-x:auto}#flowSeg button{white-space:nowrap}#flowSeg button.on{background:var(--lime)}
 @media (max-width:900px){.flow{grid-template-columns:1fr;gap:30px}.node{min-height:0}.node+.node::before{content:"↓";left:24px;top:-15px}}
 </style>
@@ -100,19 +117,14 @@
         <p>Old images nobody uses pile up, and it's hard to tell which ones are <b>safe to delete</b>.</p>
       </div>
     </div>
-    <div class="cs-block">
-      <h3>What I <span class="serif">built</span></h3>
-      <div class="moves">
-        <div class="move"><div class="k">01</div><div><h4>Bulk AI SEO</h4><p>Writes titles, meta descriptions, URL handles and image alt text for many products at once, with a Google preview and an SEO health check for each one.</p><span class="out">→ products · blog posts · collections</span></div></div>
-        <div class="move"><div class="k">02</div><div><h4>Any AI you like</h4><p>Connect any AI by adding its API: a paid one like Claude, or a free one like OpenCode. Gemini, Ollama, OpenRouter, Groq, Cerebras and Hugging Face are ready to pick from a list.</p><span class="out">→ paid or free, your choice</span></div></div>
-        <div class="move"><div class="k">03</div><div><h4>AI chat</h4><p>Ask about products, collections and orders in plain words. It can also make images and videos in sizes for posts, stories and ads.</p><span class="out">→ text · images · video · files</span></div></div>
-        <div class="move"><div class="k">04</div><div><h4>Products and prices</h4><p>Edit variant prices in a grid, find duplicate products, import and export CSV files, and create a new product from a web page link.</p><span class="out">→ bulk edits in one screen</span></div></div>
-        <div class="move"><div class="k">05</div><div><h4>Theme code editor</h4><p>Open and edit Liquid files in the browser, and back up a theme before you change it.</p><span class="out">→ Liquid · themes</span></div></div>
-        <div class="move"><div class="k">06</div><div><h4>Files and images</h4><p>Finds where each file is used before you delete it. Compresses and enhances images in bulk, and converts them to formats such as WebP and AVIF.</p><span class="out">→ TinyPNG · ImageKit · Cloudinary · reSmush.it</span></div></div>
-        <div class="move"><div class="k">07</div><div><h4>Google and backlinks</h4><p>Checks which pages Google has indexed, shows top searches, submits links to Google and rates backlinks by authority and spam risk.</p><span class="out">→ Search Console · Indexing API</span></div></div>
-        <div class="move"><div class="k">08</div><div><h4>Email campaigns</h4><p>Import contacts, group them into audiences, design emails with a live preview for desktop and mobile, and read delivery reports.</p><span class="out">→ Brevo</span></div></div>
-        <div class="move"><div class="k">09</div><div><h4>Orders and the rest</h4><p>Sales by product, customers, redirects, menus and metafields, with Excel or CSV export. Team members get their own logins.</p><span class="out">→ reports · redirects · metafields</span></div></div>
+    <div class="cs-block" style="grid-template-columns:1fr;gap:0">
+      <h3 style="position:static">What I <span class="serif">built</span></h3>
+      <p class="p-lead" style="margin-top:14px">Ten tools in one app. Pick one to see what it does.</p>
+      <div class="tk">
+        <div class="tl" id="tl" role="tablist" aria-label="Tools"></div>
+        <div class="tp" id="tp" role="tabpanel" tabindex="0"></div>
       </div>
+      <p class="note">Previews are simplified and use sample data.</p>
     </div>
   </section>
 
@@ -172,6 +184,39 @@
     flow.innerHTML=F[b.dataset.k];
     if(!matchMedia('(prefers-reduced-motion: reduce)').matches) gsap.from(flow.children,{y:24,opacity:0,stagger:.1,duration:.7,ease:'expo.out'});
   }));
+})();
+</script>
+<script>
+(function(){
+  const r=(a,b,c)=>'<div class="r"><span>'+a+'</span><i'+(c?' class="w"':'')+'>'+b+'</i></div>';
+  const T=[
+  ['AI','AI chat','Ask your store a question','Type in plain words and get products, collections or orders back. It makes images and videos too.',['Text, images and video','Reads your store','Sizes for posts and ads'],'<span class="me">Show today\'s orders</span><b>Here are today\'s orders</b>'+r('Order 1','Paid')+r('Order 2','Paid')+r('Order 3','Pending',1)],
+  ['','Bulk SEO','Fix SEO for many products at once','AI writes titles, descriptions, links and image alt text. You see how it looks on Google before you save.',['Google preview','SEO health check','Products and blogs'],'<div class="r" style="display:block"><em>yourstore.com › products</em><br><b style="font-size:18px">Red Rose Bouquet | Same-Day Gift</b><br>Fresh red roses, wrapped by hand and ready to send.</div>'+r('SEO title','✓ Good')+r('Description','✓ Good')+r('Image alt text','AI writing…',1)],
+  ['','Any AI','Bring your own AI','Add an API and it works across the whole app. Use a paid one like Claude or a free one like OpenCode.',['Paid or free','Switch any time','Local models too'],'<div class="g">'+['Claude','OpenCode','Gemini','Ollama','OpenRouter','Groq','Cerebras','Hugging Face'].map((x,n)=>r('<b>'+x+'</b>',n?'○':'● On')).join('')+'</div>'+r('<b>+ Add your own API</b>','Connect')],
+  ['Store','Products','Change prices in one grid','Edit many variants together, find duplicates, or paste a product link and let AI fill in the form.',['Bulk price edit','Find duplicates','CSV import and export'],r('<b>Small</b>','AED 49')+r('<b>Medium</b>','AED 79')+r('<b>Large</b>','AED 99')+r('3 variants changed','Save all')],
+  ['','Theme code','Edit your theme in the browser','Open any Liquid file, change it and save it to Shopify. Back up the theme first with one click.',['Liquid editor','File tree','Theme backup'],'<b>sections / header.liquid</b><code>&lt;<em>header</em> class="top"&gt;\n  {{ shop.name }}\n  {% <em>if</em> cart.item_count &gt; 0 %}\n    {% <em>render</em> \'cart-icon\' %}\n  {% <em>endif</em> %}\n&lt;/<em>header</em>&gt;</code>'+r('Ready','Save to Shopify')],
+  ['','Orders','See what really sells','Sales by product for any dates, plus customers, redirects, menus and metafields in the same place.',['Sales by product','Excel and CSV','Team logins'],[['Product A',92],['Product B',64],['Product C',41]].map(x=>'<div><b>'+x[0]+'</b><div class="bar2" style="width:'+x[1]+'%;margin-top:6px"></div></div>').join('')+r('This month','Export Excel')],
+  ['Growth','Google','Know what Google can see','Check which pages are indexed, submit the missing ones and rate your backlinks for quality and spam.',['Index checker','Search Console','Backlink ratings'],r('/products/red-roses','✓ Indexed')+r('/collections/gifts','✓ Indexed')+r('/blogs/flower-care','Not indexed',1)+r('1 page missing','Submit to Google')],
+  ['','Email','Send campaigns from the same app','Import contacts, group them and design the email with a live preview for desktop and phone.',['Audiences','Templates','Delivery reports'],r('To','VIP customers')+'<div class="r" style="display:block;text-align:center;padding:24px"><b style="font-size:20px">A little gift for you</b><br>New arrivals are here.<br><i style="display:inline-block;margin-top:12px;background:var(--lime);color:#0A0B07;padding:8px 16px;border-radius:99px">Shop now</i></div>'+r('Desktop · Mobile','Send')],
+  ['Care','Images','Lighter images, same look','Compress, enhance and convert in bulk. See where a file is used before you delete it.',['WebP and AVIF','TinyPNG and Cloudinary','Finds unused files'],'<div>Original<div class="bar2" style="width:100%;margin-top:6px;background:#5F6672"></div></div><div><b>Compressed</b><div class="bar2" style="width:38%;margin-top:6px"></div></div>'+r('hero-banner.png','→ .webp')+r('old-logo.png','Not used',1)],
+  ['','Backups','Save the whole store','Tick what you want and download it as a ZIP. Big stores are saved in small pieces.',['8 parts to choose','ZIP download','Orders and customers'],'<div class="g">'+['Files','Theme','Products','Collections','Variants','Blog posts','Orders','Customers'].map(x=>r('<b>'+x+'</b>','✓')).join('')+'</div>'+r('Store backup','Download ZIP')]];
+  const tl=document.getElementById('tl'), tp=document.getElementById('tp'), still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  tl.innerHTML=T.map((t,i)=>(t[0]?'<small aria-hidden="true">'+t[0]+'</small>':'')+'<button role="tab" id="t'+i+'" aria-controls="tp">'+t[1]+'</button>').join('');
+  const B=[...tl.querySelectorAll('button')];
+  const show=(i,go)=>{
+    const t=T[i];
+    B.forEach((b,n)=>{b.setAttribute('aria-selected',n===i);b.tabIndex=n===i?0:-1});
+    tp.setAttribute('aria-labelledby','t'+i);
+    tp.innerHTML='<div class="tv"><div class="mk">'+t[5]+'</div></div><div><h4>'+t[2]+'</h4><p class="d">'+t[3]+'</p><ul>'+t[4].map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';
+    if(!go) return;
+    tl.scrollTo({left:B[i].offsetLeft-tl.offsetLeft-20,behavior:still?'auto':'smooth'});
+    if(!still){gsap.from(tp.querySelectorAll('.mk>*'),{y:18,opacity:0,stagger:.07,duration:.55,ease:'expo.out'});gsap.from(tp.lastChild.children,{y:14,opacity:0,stagger:.06,duration:.5,ease:'expo.out'})}
+  };
+  B.forEach((b,i)=>{
+    b.addEventListener('click',()=>show(i,1));
+    b.addEventListener('keydown',e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();const n=(i+d+B.length)%B.length;show(n,1);B[n].focus({preventScroll:true})});
+  });
+  show(0);
 })();
 </script>
 </body>
