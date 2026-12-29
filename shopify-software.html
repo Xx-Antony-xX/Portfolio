@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shopify Agent Platform case study — Antony Deepak Raj</title>
-<meta name="description" content="How Antony Deepak Raj built the Shopify Agent Platform: AI SEO, a Liquid theme editor, store backups and Google indexing checks in one Laravel 11 app.">
+<meta name="description" content="Shopify Agent Platform by Antony Deepak Raj: AI chat, AI SEO, a Liquid theme editor, store backups, email campaigns and Google checks in one Laravel app.">
 <link rel="shortcut icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,6 +19,12 @@
 .node+.node::before{content:"→";position:absolute;left:-26px;top:50%;translate:0 -50%;color:var(--lime);font-size:18px}
 .node:last-child{background:var(--lime);border-color:var(--lime);color:#0A0B07}.node:last-child span,.node:last-child p{color:#0A0B07}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tags span{padding:7px 13px;border-radius:999px;border:1px solid var(--line2);font:500 13px var(--mono);color:var(--muted)}
+.reveal-lines .rl{padding-bottom:.16em;margin-bottom:-.16em}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:18px}.shot{border:1px solid var(--line2);border-radius:24px;background:#0A0C10;padding:14px;margin:0;min-width:0}
+.shot .pic{border-radius:14px;overflow:hidden;aspect-ratio:16/10}.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.shot .zoom{transform:scale(1.24);transform-origin:100% 0}
+.shot figcaption{padding:16px 8px 6px;color:var(--muted);font-size:14.5px}.shot figcaption b{display:block;font:700 19px var(--display);letter-spacing:-.02em;color:var(--ink);margin-bottom:3px}
+@media (max-width:900px){.shots{grid-template-columns:1fr}}
 #flowSeg{max-width:100%;overflow-x:auto}#flowSeg button{white-space:nowrap}#flowSeg button.on{background:var(--lime)}
 @media (max-width:900px){.flow{grid-template-columns:1fr;gap:30px}.node{min-height:0}.node+.node::before{content:"↓";left:24px;top:-15px}}
 </style>
@@ -34,7 +40,8 @@
   <ul>
     <li><a href="index.html#work">Work</a></li>
     <li><a href="#overview">Overview</a></li>
-    <li><a href="#modules">Modules</a></li>
+    <li><a href="#screens">Screens</a></li>
+    <li><a href="#modules">Tools</a></li>
     <li><a href="#system">System</a></li>
   </ul>
   <div style="display:flex;align-items:center;gap:14px">
@@ -51,11 +58,11 @@
       <span class="line" style="display:block;overflow:hidden"><span style="display:inline-block">big stores, run</span></span>
       <span class="line" style="display:block;overflow:hidden"><span style="display:inline-block">from <span class="serif grad">one place</span>.</span></span>
     </h1>
-    <p class="p-lead">Shopify Agent Platform is my own web app for running large Shopify stores. It writes SEO text with any AI you connect, edits theme code in the browser, backs up the whole store and checks what Google has indexed.</p>
+    <p class="p-lead">Shopify Agent Platform is a web app I built at Data Plus Technologies for running Shopify stores. Ask the AI about your store, fix SEO in bulk, edit theme code, back everything up and send email campaigns, without switching tools.</p>
     <div class="cs-meta">
       <div><span>My role</span><b>Lead Software Architect</b></div>
-      <div><span>Built with</span><b>Laravel 11 · PHP 8.1+ · MySQL</b></div>
-      <div><span>Shopify</span><b>GraphQL &amp; REST Admin API</b></div>
+      <div><span>Company</span><b>Data Plus Technologies</b></div>
+      <div><span>Built with</span><b>Laravel 11 · PHP · Shopify API</b></div>
       <div><span>AI</span><b>Any AI with an API, paid or free</b></div>
     </div>
   </div>
@@ -66,10 +73,21 @@
     <div class="sec-label"><i></i><b>01</b> Overview</div>
     <h2 class="h2 reveal-lines"><span class="rl"><span>What's <span class="serif">inside</span>.</span></span></h2>
     <div class="results">
-      <div class="res"><div class="sp"></div><b class="up" data-to="6">0</b><p>Tools in one platform</p></div>
-      <div class="res"><div class="sp"></div><b class="up" data-to="7">0</b><p>Parts of a store it can back up</p></div>
-      <div class="res"><div class="sp"></div><b class="dn" data-to="1">0</b><p>API key to plug in the AI you prefer</p></div>
-      <div class="res"><div class="sp"></div><b class="dn" data-to="3">0</b><p>Image compression services connected</p></div>
+      <div class="res"><div class="sp"></div><b class="up" data-to="30">0</b><p>Screens in one app, from orders to SEO</p></div>
+      <div class="res"><div class="sp"></div><b class="up" data-to="8">0</b><p>Parts of a store you can back up</p></div>
+      <div class="res"><div class="sp"></div><b class="dn" data-to="9">0</b><p>Ways to connect AI, including your own API</p></div>
+      <div class="res"><div class="sp"></div><b class="dn" data-to="4">0</b><p>Image tools built in, such as TinyPNG and Cloudinary</p></div>
+    </div>
+  </section>
+
+  <section id="screens" style="padding-top:90px">
+    <div class="sec-label"><i></i><b>02</b> The real app</div>
+    <h2 class="h2 reveal-lines" style="margin-bottom:44px"><span class="rl"><span>See it <span class="serif">working</span>.</span></span></h2>
+    <div class="shots">
+      <figure class="shot"><div class="pic"><img src="images/shopify-agent-chat.jpg" alt="AI chat screen that asks How can I help you" width="1360" height="881" loading="lazy"></div><figcaption><b>Chat with your store</b>Ask for products, collections or today's orders.</figcaption></figure>
+      <figure class="shot"><div class="pic"><img src="images/shopify-agent-clone.jpg" alt="Form that copies a product from a web page link using AI" width="1360" height="881" loading="lazy"></div><figcaption><b>Add a product from a link</b>Paste a product page and AI fills in the form.</figcaption></figure>
+      <figure class="shot"><div class="pic"><img src="images/shopify-agent-backups.jpg" class="zoom" alt="Backup screen with eight parts of a store to choose from" width="1360" height="881" loading="lazy"></div><figcaption><b>Back up what you choose</b>Tick the parts you want and press one button.</figcaption></figure>
+      <figure class="shot"><div class="pic"><img src="images/shopify-agent-images.jpg" class="zoom" alt="Image converter with format and quality settings" width="1360" height="881" loading="lazy"></div><figcaption><b>Fix images in batches</b>Convert, resize, sharpen and compress.</figcaption></figure>
     </div>
   </section>
 
@@ -85,12 +103,15 @@
     <div class="cs-block">
       <h3>What I <span class="serif">built</span></h3>
       <div class="moves">
-        <div class="move"><div class="k">01</div><div><h4>AI SEO and alt text</h4><p>Writes meta descriptions and image alt text in batches. Connect any AI by adding its API: a paid one like Claude, or a free one like OpenCode. If one fails, another can take over.</p><span class="out">→ Claude · Gemini · OpenCode · Ollama</span></div></div>
-        <div class="move"><div class="k">02</div><div><h4>Theme editor in the browser</h4><p>Edit templates, sections, snippets and locales with a file tree and code highlighting, then send changes straight to Shopify. Snapshots let you roll back.</p><span class="out">→ Shopify Asset API · Liquid</span></div></div>
-        <div class="move"><div class="k">03</div><div><h4>Full store backups</h4><p>Saves themes, products, files, variants, collections, orders and customers into tidy ZIP folders. It works in small chunks, so big stores don't time out.</p><span class="out">→ ZipArchive · chunked streaming</span></div></div>
-        <div class="move"><div class="k">04</div><div><h4>Unused media scanner</h4><p>Checks every Liquid template and metafield to find files nothing points to, and compresses the images you keep.</p><span class="out">→ TinyPNG · ImageKit · Cloudinary</span></div></div>
-        <div class="move"><div class="k">05</div><div><h4>Google indexing checks</h4><p>Checks the live indexing status of thousands of store URLs in batches and asks Google to crawl them again.</p><span class="out">→ Search Console · Indexing API</span></div></div>
-        <div class="move"><div class="k">06</div><div><h4>Redirects and metafields</h4><p>Manages 301 and 302 redirects in bulk with CSV import and export, backs up menus and shows metafields in a clear layout.</p><span class="out">→ CSV · metafields · metaobjects</span></div></div>
+        <div class="move"><div class="k">01</div><div><h4>Bulk AI SEO</h4><p>Writes titles, meta descriptions, URL handles and image alt text for many products at once, with a Google preview and an SEO health check for each one.</p><span class="out">→ products · blog posts · collections</span></div></div>
+        <div class="move"><div class="k">02</div><div><h4>Any AI you like</h4><p>Connect any AI by adding its API: a paid one like Claude, or a free one like OpenCode. Gemini, Ollama, OpenRouter, Groq, Cerebras and Hugging Face are ready to pick from a list.</p><span class="out">→ paid or free, your choice</span></div></div>
+        <div class="move"><div class="k">03</div><div><h4>AI chat</h4><p>Ask about products, collections and orders in plain words. It can also make images and videos in sizes for posts, stories and ads.</p><span class="out">→ text · images · video · files</span></div></div>
+        <div class="move"><div class="k">04</div><div><h4>Products and prices</h4><p>Edit variant prices in a grid, find duplicate products, import and export CSV files, and create a new product from a web page link.</p><span class="out">→ bulk edits in one screen</span></div></div>
+        <div class="move"><div class="k">05</div><div><h4>Theme code editor</h4><p>Open and edit Liquid files in the browser, and back up a theme before you change it.</p><span class="out">→ Liquid · themes</span></div></div>
+        <div class="move"><div class="k">06</div><div><h4>Files and images</h4><p>Finds where each file is used before you delete it. Compresses and enhances images in bulk, and converts them to formats such as WebP and AVIF.</p><span class="out">→ TinyPNG · ImageKit · Cloudinary · reSmush.it</span></div></div>
+        <div class="move"><div class="k">07</div><div><h4>Google and backlinks</h4><p>Checks which pages Google has indexed, shows top searches, submits links to Google and rates backlinks by authority and spam risk.</p><span class="out">→ Search Console · Indexing API</span></div></div>
+        <div class="move"><div class="k">08</div><div><h4>Email campaigns</h4><p>Import contacts, group them into audiences, design emails with a live preview for desktop and mobile, and read delivery reports.</p><span class="out">→ Brevo</span></div></div>
+        <div class="move"><div class="k">09</div><div><h4>Orders and the rest</h4><p>Sales by product, customers, redirects, menus and metafields, with Excel or CSV export. Team members get their own logins.</p><span class="out">→ reports · redirects · metafields</span></div></div>
       </div>
     </div>
   </section>
@@ -116,8 +137,8 @@
       <h3>Under the <span class="serif">hood</span></h3>
       <div class="txt">
         <p>A <b>Laravel 11 core</b> sits between the browser and every outside service. Each big job has its own controller, and Shopify access tokens are <b>encrypted</b>.</p>
-        <p>Long jobs stream their progress to the page, so you can see what's happening. Data lives in MySQL, and backups are written to disk as ZIP files.</p>
-        <div class="tags"><span>Laravel 11</span><span>MySQL</span><span>Shopify GraphQL</span><span>Shopify REST</span><span>Any AI API</span><span>Claude</span><span>OpenCode</span><span>Ollama</span><span>Llama 3</span><span>Mistral</span><span>Gemini</span><span>Search Console</span><span>SSE</span><span>GSAP</span></div>
+        <p>Long jobs stream their progress to the page, so you can see what's happening. Backups are saved as ZIP files you can download. The same app also has a WordPress portal.</p>
+        <div class="tags"><span>Laravel 11</span><span>Shopify API</span><span>Liquid</span><span>Any AI API</span><span>Claude</span><span>OpenCode</span><span>Gemini</span><span>Ollama</span><span>OpenRouter</span><span>Groq</span><span>Hugging Face</span><span>Search Console</span><span>Brevo</span><span>Cloudinary</span></div>
       </div>
     </div>
   </section>
@@ -143,8 +164,8 @@
   const flow=document.getElementById('flow'), btns=[...document.querySelectorAll('#flowSeg button')];
   const F={seo:flow.innerHTML};
   const make=a=>a.map(n=>'<div class="node"><span>'+n[0]+'</span><b>'+n[1]+'</b><p>'+n[2]+'</p></div>').join('');
-  F.theme=make([['Browser','Edit the code','Open a file from the tree and change it.'],['Laravel 11','Snapshot first','Keeps the old version so you can roll back.'],['Shopify','Asset API','Sends the changed file to the theme.'],['Store','Theme updated','The change is in place, with undo ready.']]);
-  F.backup=make([['Browser','Pick the parts','Themes, products, orders and more.'],['Laravel 11','Backup controller','Splits the work into small chunks.'],['Shopify','Admin API','Reads the store data piece by piece.'],['Disk','ZIP ready','Everything in tidy folders.']]);
+  F.theme=make([['Browser','Open a file','Pick a Liquid file from the tree.'],['Browser','Edit the code','Change it in the built-in editor.'],['Laravel 11','Save changes','Sends the file to Shopify.'],['Shopify','Theme updated','The new code is in the theme.']]);
+  F.backup=make([['Browser','Pick the parts','Eight to choose from, such as themes and orders.'],['Laravel 11','Backup controller','Splits the work into small chunks.'],['Shopify','Admin API','Reads the store data piece by piece.'],['Disk','ZIP ready','Everything in tidy folders.']]);
   F.index=make([['Browser','Choose URLs','Pick the store pages to check.'],['Laravel 11','Batch check','Works through the list in groups.'],['Google','Search Console','Returns the live status of each page.'],['Google','Crawl requested','Sent through the Indexing API.']]);
   btns.forEach(b=>b.addEventListener('click',()=>{
     btns.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
