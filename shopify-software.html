@@ -51,12 +51,12 @@
       <span class="line" style="display:block;overflow:hidden"><span style="display:inline-block">big stores, run</span></span>
       <span class="line" style="display:block;overflow:hidden"><span style="display:inline-block">from <span class="serif grad">one place</span>.</span></span>
     </h1>
-    <p class="p-lead">Shopify Agent Platform is my own web app for running large Shopify stores. It writes SEO text with AI, edits theme code in the browser, backs up the whole store and checks what Google has indexed.</p>
+    <p class="p-lead">Shopify Agent Platform is my own web app for running large Shopify stores. It writes SEO text with any AI you connect, edits theme code in the browser, backs up the whole store and checks what Google has indexed.</p>
     <div class="cs-meta">
       <div><span>My role</span><b>Lead Software Architect</b></div>
       <div><span>Built with</span><b>Laravel 11 · PHP 8.1+ · MySQL</b></div>
       <div><span>Shopify</span><b>GraphQL &amp; REST Admin API</b></div>
-      <div><span>AI</span><b>Ollama local models · Gemini</b></div>
+      <div><span>AI</span><b>Any AI with an API, paid or free</b></div>
     </div>
   </div>
 </header>
@@ -68,7 +68,7 @@
     <div class="results">
       <div class="res"><div class="sp"></div><b class="up" data-to="6">0</b><p>Tools in one platform</p></div>
       <div class="res"><div class="sp"></div><b class="up" data-to="7">0</b><p>Parts of a store it can back up</p></div>
-      <div class="res"><div class="sp"></div><b class="dn" data-to="2">0</b><p>AI engines, so one can take over from the other</p></div>
+      <div class="res"><div class="sp"></div><b class="dn" data-to="1">0</b><p>API key to plug in the AI you prefer</p></div>
       <div class="res"><div class="sp"></div><b class="dn" data-to="3">0</b><p>Image compression services connected</p></div>
     </div>
   </section>
@@ -85,7 +85,7 @@
     <div class="cs-block">
       <h3>What I <span class="serif">built</span></h3>
       <div class="moves">
-        <div class="move"><div class="k">01</div><div><h4>AI SEO and alt text</h4><p>Writes meta descriptions and image alt text in batches. It uses local Ollama models or the Gemini API, and switches to the other if one fails.</p><span class="out">→ Ollama · Gemini · batch queue</span></div></div>
+        <div class="move"><div class="k">01</div><div><h4>AI SEO and alt text</h4><p>Writes meta descriptions and image alt text in batches. Connect any AI by adding its API: a paid one like Claude, or a free one like OpenCode. If one fails, another can take over.</p><span class="out">→ Claude · Gemini · OpenCode · Ollama</span></div></div>
         <div class="move"><div class="k">02</div><div><h4>Theme editor in the browser</h4><p>Edit templates, sections, snippets and locales with a file tree and code highlighting, then send changes straight to Shopify. Snapshots let you roll back.</p><span class="out">→ Shopify Asset API · Liquid</span></div></div>
         <div class="move"><div class="k">03</div><div><h4>Full store backups</h4><p>Saves themes, products, files, variants, collections, orders and customers into tidy ZIP folders. It works in small chunks, so big stores don't time out.</p><span class="out">→ ZipArchive · chunked streaming</span></div></div>
         <div class="move"><div class="k">04</div><div><h4>Unused media scanner</h4><p>Checks every Liquid template and metafield to find files nothing points to, and compresses the images you keep.</p><span class="out">→ TinyPNG · ImageKit · Cloudinary</span></div></div>
@@ -106,8 +106,8 @@
         </div>
         <div class="flow" id="flow" aria-live="polite">
           <div class="node"><span>Browser</span><b>Choose products</b><p>Pick what needs SEO or alt text.</p></div>
-          <div class="node"><span>Laravel 11</span><b>SEO controller</b><p>Queues the batch and picks the AI engine.</p></div>
-          <div class="node"><span>AI</span><b>Ollama or Gemini</b><p>Writes the text. The other takes over if one fails.</p></div>
+          <div class="node"><span>Laravel 11</span><b>SEO controller</b><p>Queues the batch and sends it to the AI you chose.</p></div>
+          <div class="node"><span>AI</span><b>Any AI you connect</b><p>Paid like Claude, or free like OpenCode.</p></div>
           <div class="node"><span>Shopify</span><b>Text saved</b><p>Sent to the store through the Admin API.</p></div>
         </div>
       </div>
@@ -117,7 +117,7 @@
       <div class="txt">
         <p>A <b>Laravel 11 core</b> sits between the browser and every outside service. Each big job has its own controller, and Shopify access tokens are <b>encrypted</b>.</p>
         <p>Long jobs stream their progress to the page, so you can see what's happening. Data lives in MySQL, and backups are written to disk as ZIP files.</p>
-        <div class="tags"><span>Laravel 11</span><span>MySQL</span><span>Shopify GraphQL</span><span>Shopify REST</span><span>Ollama</span><span>Llama 3</span><span>Mistral</span><span>Gemini</span><span>Search Console</span><span>SSE</span><span>GSAP</span></div>
+        <div class="tags"><span>Laravel 11</span><span>MySQL</span><span>Shopify GraphQL</span><span>Shopify REST</span><span>Any AI API</span><span>Claude</span><span>OpenCode</span><span>Ollama</span><span>Llama 3</span><span>Mistral</span><span>Gemini</span><span>Search Console</span><span>SSE</span><span>GSAP</span></div>
       </div>
     </div>
   </section>
